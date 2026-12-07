@@ -1,0 +1,29 @@
+#######################################################
+# RSV vaccination
+#######################################################
+# administration, declined, contraindicated (NHSD primary care domain refsets)
+nhsd-primary-care-domain-refsets/rsvadmin_cod/20260630
+nhsd-primary-care-domain-refsets/rsvdec_cod/20260630
+nhsd-primary-care-domain-refsets/rsvcon_cod/20260630
+# dm+d: no NHS drug refset for RSV vaccines; RSV products are filtered from this list by BNF code in analysis/codelists.py
+opensafely/bnf-chapter-14-immunological-products-and-vaccines-dmd/32a6ff78
+# pregnancy context: codes indicating the patient is pregnant
+nhsd-primary-care-domain-refsets/preg_cod/20260630
+# eligibility context: care home
+nhsd-primary-care-domain-refsets/carehome_cod/20260630
+# eligibility context: at-risk 65-74 (own definition from the Green Book; the RSV business rules v3.0 have no at-risk clusters)
+# chronic respiratory disease
+nhsd-primary-care-domain-refsets/crdatrisk1_cod/20260630
+# poorly controlled asthma: diagnosis, resolved, emergency admission, inhaled corticosteroids
+nhsd-primary-care-domain-refsets/ast_cod/20260630
+nhsd-primary-care-domain-refsets/astres_cod/20260630
+nhsd-primary-care-domain-refsets/astadmsn_cod/20260630
+nhs-drug-refsets/asttrtatrisk1_cod/20260630
+# immunosuppression due to disease: persisting, resolved
+nhsd-primary-care-domain-refsets/imatrisk1_cod/20260630
+nhsd-primary-care-domain-refsets/imresatrisk1_cod/20260630
+# immunosuppression due to treatment or time-limited: procedures, expiring codes, systemic immunosuppressant drugs
+nhsd-primary-care-domain-refsets/imtrtatrisk1_cod/20260630
+nhsd-primary-care-domain-refsets/imtemp_cod/20260630
+nhs-drug-refsets/eppmiscimmdrug_cod/20260630
+nhs-drug-refsets/immorgtranspdrug_cod/20260630

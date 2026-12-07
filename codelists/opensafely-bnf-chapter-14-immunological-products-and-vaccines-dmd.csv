@@ -1,0 +1,670 @@
+code,term,dmd_id,dmd_type,bnf_code
+11957911000001100,Tuberculin purified protein derivative (RT 23) 100 tuberculin units/ml solution for injection 1.5ml vials,11957911000001100,VMP,140300000AAADAD
+17994211000001108,Tuberculin purified protein derivative (RT 23) 100 tuberculin units/ml solution for injection 1.5ml vials,17994211000001108,AMP,140300000AAADAD
+11958011000001103,Tuberculin purified protein derivative (RT 23) 20 tuberculin units/ml solution for injection 1.5ml vials,11958011000001103,VMP,140300000AAAEAE
+17994411000001107,Tuberculin purified protein derivative (RT 23) 20 tuberculin units/ml solution for injection 1.5ml vials,17994411000001107,AMP,140300000AAAEAE
+11954211000001102,Tuberculin PPD RT 23 SSI 100 tuberculin units/ml solution for injection 1.5ml vials,11954211000001102,AMP,140300000BKBGAD
+11953911000001109,Tuberculin PPD RT 23 SSI 20 tuberculin units/ml solution for injection 1.5ml vials,11953911000001109,AMP,140300000BKBHAE
+39714111000001100,"Hepatitis A vaccine (inactivated, adsorbed) suspension for injection 1ml pre-filled syringes",39714111000001100,VMP,140400030AAACAC
+36055611000001107,"Hepatitis A vaccine (inactivated, adsorbed) suspension for injection 0.5ml pre-filled syringes",36055611000001107,VMP,140400030AAADAD
+7641111000001107,"Hepatitis A vaccine (inactivated, adsorbed) emulsion for injection 0.5ml pre-filled syringes",7641111000001107,VMP,140400030AAAIAI
+4672111000001109,"Hepatitis A vaccine (inactivated, adsorbed) suspension for injection 0.5ml vials",4672111000001109,VMP,140400030AAAJAJ
+31002511000001108,"Hepatitis A vaccine (inactivated, adsorbed) suspension for injection 1ml vials",31002511000001108,VMP,140400030AAAKAK
+3006311000001105,Havrix Monodose vaccine suspension for injection 1ml pre-filled syringes,3006311000001105,AMP,140400030BBACAC
+3003611000001106,Havrix Junior Monodose vaccine suspension for injection 0.5ml pre-filled syringes,3003611000001106,AMP,140400030BBADAD
+30997311000001102,Havrix Monodose vaccine suspension for injection 1ml vials,30997311000001102,AMP,140400030BBAEAK
+30997511000001108,Havrix Junior Monodose vaccine suspension for injection 0.5ml vials,30997511000001108,AMP,140400030BBAFAJ
+3004111000001101,Avaxim vaccine suspension for injection 0.5ml pre-filled syringes,3004111000001101,AMP,140400030BCAAAD
+41550911000001109,Avaxim Junior vaccine suspension for injection 0.5ml pre-filled syringes,41550911000001109,AMP,140400030BCABAD
+3005111000001102,VAQTA Paediatric vaccine suspension for injection 0.5ml pre-filled syringes,3005111000001102,AMP,140400030BDAAAD
+21732911000001105,VAQTA Adult vaccine suspension for injection 1ml pre-filled syringes,21732911000001105,AMP,140400030BDABAC
+3006711000001109,VAQTA vaccine suspension for injection 1ml pre-filled syringes,3006711000001109,AMP,140400030BDABAC
+4643211000001105,VAQTA Paediatric vaccine suspension for injection 0.5ml vials,4643211000001105,AMP,140400030BDACAJ
+33209211000001101,VAQTA Adult vaccine suspension for injection 1ml vials,33209211000001101,AMP,140400030BDADAK
+7639411000001100,Epaxal vaccine emulsion for injection 0.5ml pre-filled syringes,7639411000001100,AMP,140400030BEAAAI
+4639911000001104,Varicella vaccine (live) powder and solvent for solution for injection 0.5ml vials,4639911000001104,VMP,140400050AAABAB
+7990711000001108,Varicella vaccine (live) powder and solvent for suspension for injection 0.5ml vials,7990711000001108,VMP,140400050AAACAC
+4622911000001106,Varilrix vaccine powder and solvent for solution for injection 0.5ml vials,4622911000001106,AMP,140400050BBAAAB
+7995511000001108,Varivax vaccine powder and solvent for suspension for injection 0.5ml vials,7995511000001108,AMP,140400050BCAAAC
+4702411000001104,Diphtheria / Tetanus / Pertussis (acellular component) vaccine (adsorbed) injection pre-filled syringes / Haemophilus type b conjugate vaccine injection vials,4702411000001104,VMP,140400060AAADAD
+4689111000001105,Act-HIB DTP vaccine injection pack,4689111000001105,AMP,140400060BBACAD
+4695011000001106,Infanrix-Hib vaccine injection pack,4695011000001106,AMP,140400060BCAAAD
+36055511000001108,Hepatitis A (inactivated) / Hepatitis B (rDNA) vaccine (adsorbed) suspension for injection 1ml pre-filled syringes,36055511000001108,VMP,140400070AAAAAA
+36055411000001109,Hepatitis A (inactivated) / Hepatitis B (rDNA) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,36055411000001109,VMP,140400070AAABAB
+19448411000001104,Hepatitis A (inactivated) / Hepatitis B (rDNA) vaccine (adsorbed) suspension for injection 1ml vials,19448411000001104,VMP,140400070AAACAC
+2993111000001103,Twinrix Adult vaccine suspension for injection 1ml pre-filled syringes,2993111000001103,AMP,140400070BBAAAA
+2997511000001102,Twinrix Paediatric vaccine suspension for injection 0.5ml pre-filled syringes,2997511000001102,AMP,140400070BBABAB
+19379811000001101,Twinrix Adult vaccine suspension for Injection 1ml vials,19379811000001101,AMP,140400070BBACAC
+12951811000001104,Ambirix vaccine suspension for injection 1ml pre-filled syringes,12951811000001104,AMP,140400070BCAAAA
+10246611000001100,Tick-borne encephalitis vaccine (inactivated) suspension for injection 0.25ml pre-filled syringes,10246611000001100,VMP,1404000AAAAAAAA
+10246811000001101,Tick-borne encephalitis vaccine (inactivated) suspension for injection 0.5ml pre-filled syringes,10246811000001101,VMP,1404000AAAAABAB
+5006811000001109,FSME-Immun vaccine suspension for injection 0.5ml pre-filled syringes,5006811000001109,AMP,1404000AABBAAAB
+10230411000001101,FSME-Immun Junior vaccine suspension for injection 0.25ml pre-filled syringes,10230411000001101,AMP,1404000AABBABAA
+13507411000001103,TicoVac vaccine suspension for injection 0.5ml pre-filled syringes,13507411000001103,AMP,1404000AABDAAAB
+14603111000001107,TicoVac Junior vaccine suspension for injection 0.25ml pre-filled syringes,14603111000001107,AMP,1404000AABDABAA
+11236711000001100,Hepatitis A HM175 strain (adsorbed) / Typhoid polysaccharide vaccine suspension for injection 1ml pre-filled syringes,11236711000001100,VMP,1404000ADAAAAAA
+11236611000001109,Hepatitis A GBM strain (adsorbed) / Typhoid polysaccharide vaccine suspension for injection 1ml pre-filled syringes,11236611000001109,VMP,1404000ADAAABAB
+11235311000001109,Hepatyrix vaccine suspension for injection 1ml pre-filled syringes,11235311000001109,AMP,1404000ADBBAAAA
+11235911000001105,ViATIM vaccine suspension for injection 1ml pre-filled syringes,11235911000001105,AMP,1404000ADBCAAAB
+9904411000001100,Haemophilus type b / Meningococcal C conjugate vaccine powder and solvent for solution for injection 0.5ml vials,9904411000001100,VMP,1404000AFAAAAAA
+9903711000001109,Menitorix vaccine powder and solvent for solution for injection 0.5ml vials,9903711000001109,AMP,1404000AFBBAAAA
+10353511000001102,Rotavirus vaccine live oral suspension 1ml vials,10353511000001102,VMP,1404000AGAAAAAA
+17996111000001109,Rotavirus vaccine live oral suspension 1.5ml pre-filled syringes,17996111000001109,VMP,1404000AGAAABAB
+34617511000001108,Rotavirus vaccine live oral suspension 1.5ml tube,34617511000001108,VMP,1404000AGAAACAC
+10344411000001100,Rotarix vaccine live powder and solvent for oral suspension 1ml vials,10344411000001100,AMP,1404000AGBBAAAA
+17992311000001107,Rotarix vaccine live oral suspension 1.5ml pre-filled syringes,17992311000001107,AMP,1404000AGBBABAB
+34609911000001106,Rotarix vaccine live oral suspension 1.5ml tube,34609911000001106,AMP,1404000AGBBACAC
+10893611000001107,"Human papillomavirus (type 6, 11, 16, 18) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes",10893611000001107,VMP,1404000AHAAAAAA
+10880211000001104,Gardasil vaccine suspension for injection 0.5ml pre-filled syringes,10880211000001104,AMP,1404000AHBBAAAA
+12299011000001104,"Human papillomavirus (type 16, 18) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes",12299011000001104,VMP,1404000AIAAAAAA
+12238911000001100,Cervarix vaccine suspension for injection 0.5ml pre-filled syringes,12238911000001100,AMP,1404000AIBBAAAA
+15651211000001104,"Influenza H1N1 vaccine (split virion, inactivated, adjuvanted) emulsion and suspension for emulsion for injection",15651211000001104,VMP,1404000AJAAAAAA
+15651011000001109,Pandemrix vaccine emulsion and suspension for emulsion for injection,15651011000001109,AMP,1404000AJBBAAAA
+15651311000001107,"Influenza H1N1 vaccine (whole virion, Vero cell derived, inactivated) suspension for injection",15651311000001107,VMP,1404000AKAAAAAA
+15650611000001107,"Celvapan (H1N1) vaccine (whole virion, Vero cell derived, inactivated) suspension for injection",15650611000001107,AMP,1404000AKBBAAAA
+20113811000001103,Shingles (Herpes Zoster) vaccine (live) powder and solvent for suspension for injection 0.65ml pre-filled syringes,20113811000001103,VMP,1404000ALAAAAAA
+38737511000001105,Shingles (Herpes Zoster) adjuvanted recombinant vaccine powder and solvent for suspension for injection 0.5ml vials,38737511000001105,VMP,1404000ALAAABAB
+39756611000001109,Shingles (Herpes Zoster) adjuvanted recombinant vaccine powder and suspension for suspension for injection 0.5ml vials,39756611000001109,VMP,1404000ALAAACAC
+20110511000001107,Zostavax vaccine powder and solvent for suspension for injection 0.65ml pre-filled syringes,20110511000001107,AMP,1404000ALBBAAAA
+38736811000001106,Shingrix (Herpes Zoster) adjuvanted recombinant vaccine powder and solvent for suspension for injection 0.5ml vials,38736811000001106,AMP,1404000ALBCAAAB
+39655511000001105,Shingrix (Herpes Zoster) adjuvanted recombinant vaccine powder and suspension for suspension for injection 0.5ml vials,39655511000001105,AMP,1404000ALBCABAC
+33494711000001106,"Human papillomavirus (type 6, 11, 16, 18, 31, 33, 45, 52, 58) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes",33494711000001106,VMP,1404000AMAAAAAA
+33493111000001108,Gardasil 9 vaccine suspension for injection 0.5ml pre-filled syringes,33493111000001108,AMP,1404000AMBBAAAA
+3559211000001100,Meningococcal polysaccharide A and C vaccine powder and solvent for solution for injection vials,3559211000001100,VMP,1404000ANAAAAAA
+4830711000001100,Mengivac A + C vaccine powder and solvent for solution for injection vials,4830711000001100,AMP,1404000ANBBAAAA
+3492811000001107,AC Vax vaccine powder and solvent for solution for injection vials,3492811000001107,AMP,1404000ANBCAAAA
+39718611000001103,Meningococcal C conjugate vaccine suspension for injection 0.5ml vials,39718611000001103,VMP,1404000APAAAAAA
+7353311000001101,Meningococcal C conjugate vaccine powder and solvent for suspension for injection 0.5ml vials,7353311000001101,VMP,1404000APAAABAB
+39718511000001102,Meningococcal C conjugate vaccine suspension for injection 0.5ml pre-filled syringes,39718511000001102,VMP,1404000APAAACAC
+3491411000001100,Meningitec vaccine suspension for injection 0.5ml vials,3491411000001100,AMP,1404000APBBAAAA
+13631611000001105,Meningitec vaccine suspension for injection 0.5ml pre-filled syringes,13631611000001105,AMP,1404000APBBABAC
+7336611000001104,Menjugate vaccine powder and solvent for suspension for injection 0.5ml vials,7336611000001104,AMP,1404000APBCAAAB
+4793211000001106,NeisVac-C vaccine suspension for injection 0.5ml pre-filled syringes,4793211000001106,AMP,1404000APBDAAAC
+23611911000001107,Generic Bexsero vaccine suspension for injection 0.5ml pre-filled syringes,23611911000001107,VMP,1404000AQAAAAAA
+23584211000001109,Bexsero vaccine suspension for injection 0.5ml pre-filled syringes,23584211000001109,AMP,1404000AQBBAAAA
+34617111000001104,Generic Trumenba vaccine suspension for injection 0.5ml pre-filled syringes,34617111000001104,VMP,1404000AQBCAAA0
+34610811000001107,Trumenba vaccine suspension for injection 0.5ml pre-filled syringes,34610811000001107,AMP,1404000AQBCAAA0
+15437211000001107,"Japanese encephalitis vaccine (inactivated, adsorbed) suspension for injection 0.5ml pre-filled syringes",15437211000001107,VMP,1404000ARAAAAAA
+15399311000001108,Ixiaro vaccine suspension for injection 0.5ml pre-filled syringes,15399311000001108,AMP,1404000ARBBAAAA
+13756811000001108,Japanese encephalitis vaccine solution for injection 10ml vials,13756811000001108,VMP,1404000ASAAAAAA
+13756911000001103,Japanese encephalitis vaccine solution for injection 1ml vials,13756911000001103,VMP,1404000ASAAABAB
+13757011000001104,Japanese encephalitis vaccine solution for injection 20ml vials,13757011000001104,VMP,1404000ASAAACAC
+13746011000001104,Japanese encephalitis GCVC vaccine solution for injection 1ml vials,13746011000001104,AMP,1404000ASBBAAAB
+13747911000001102,Japanese encephalitis GCVC vaccine solution for injection 10ml vials,13747911000001102,AMP,1404000ASBBABAA
+13748211000001105,Japanese encephalitis GCVC vaccine solution for injection 20ml vials,13748211000001105,AMP,1404000ASBBACAC
+39116211000001106,"Generic COVID-19 Vaccine Vaxzevria (ChAdOx1 S [recombinant]) not less than 2.5x100,000,000 infectious units/0.5ml dose suspension for injection multidose vials",39116211000001106,VMP,1404000ATAAAAAA
+39233911000001100,Generic COVID-19 Vaccine Janssen (Ad26.COV2-S [recombinant]) 0.5ml dose suspension for injection multidose vials,39233911000001100,VMP,1404000ATAAABAB
+39828011000001104,Generic COVID-19 Vaccine Medicago (CoVLP) 3.75micrograms/0.5ml dose emulsion for injection multidose vials,39828011000001104,VMP,1404000ATAAACAC
+39478211000001100,"Generic COVID-19 Vaccine Nuvaxovid (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection multidose vials",39478211000001100,VMP,1404000ATAAADAD
+39375211000001103,Generic COVID-19 Vaccine Valneva (inactivated adjuvanted whole virus) 40antigen units/0.5ml dose suspension for injection multidose vials,39375211000001103,VMP,1404000ATAAAEAE
+39116111000001100,Generic Comirnaty COVID-19 mRNA Vaccine 30micrograms/0.3ml dose concentrate for dispersion for injection multidose vials,39116111000001100,VMP,1404000ATAAAFAF
+39326811000001106,Generic Spikevax COVID-19 mRNA (nucleoside modified) Vaccine 0.1mg/0.5ml dose dispersion for injection multidose vials,39326811000001106,VMP,1404000ATAAAGAG
+40329811000001103,Generic CoronaVac COVID-19 Vaccine (adjuvanted) 600U/0.5ml dose suspension for injection vials,40329811000001103,VMP,1404000ATAAAHAH
+40335311000001107,Generic COVID-19 Vaccine Covaxin (NIV-2020-770 inactivated) 6micrograms/0.5ml dose suspension for injection multidose vials,40335311000001107,VMP,1404000ATAAAIAI
+40335411000001100,Generic COVID-19 Vaccine Covaxin (NIV-2020-770 inactivated) 6micrograms/0.5ml dose suspension for injection vials,40335411000001100,VMP,1404000ATAAAJAJ
+40335511000001101,Generic COVID-19 Vaccine Sinopharm BIBP (inactivated adjuvanted) 6.5U/0.5ml dose suspension for injection pre-filled syringes,40335511000001101,VMP,1404000ATAAAKAK
+40335611000001102,Generic COVID-19 Vaccine Sinopharm BIBP (inactivated adjuvanted) 6.5U/0.5ml dose suspension for injection vials,40335611000001102,VMP,1404000ATAAALAL
+40366311000001107,"Generic COVID-19 Vaccine Covishield (ChAdOx1 S [recombinant]) 5x10,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40366311000001107,VMP,1404000ATAAAMAM
+40366411000001100,"Generic COVID-19 Vaccine Covishield (ChAdOx1 S [recombinant]) 5x10,000,000,000 viral particles/0.5ml dose solution for injection vials",40366411000001100,VMP,1404000ATAAANAN
+40388611000001103,"Generic COVID-19 Vaccine Sputnik V Component I (recombinant serotype 26 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40388611000001103,VMP,1404000ATAAAPAP
+40388711000001107,"Generic COVID-19 Vaccine Sputnik V Component I (recombinant serotype 26 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection vials",40388711000001107,VMP,1404000ATAAAQAQ
+40388811000001104,"Generic COVID-19 Vaccine Sputnik V Component II (recombinant serotype 5 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40388811000001104,VMP,1404000ATAAARAR
+40388911000001109,"Generic COVID-19 Vaccine Sputnik V Component II (recombinant serotype 5 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection vials",40388911000001109,VMP,1404000ATAAASAS
+40389011000001100,Generic Comirnaty Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.2ml dose concentrate for dispersion for injection multidose vials,40389011000001100,VMP,1404000ATAAATAT
+40411511000001102,"Generic COVID-19 Vaccine AZD2816 AstraZeneca (ChAdOx1 nCOV-19) 3.5x10,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40411511000001102,VMP,1404000ATAAAUAU
+40506711000001109,Generic COVID-19 Vaccine Sanofi (CoV2 preS dTM monovalent D614 [recombinant]) 5micrograms/0.5ml dose suspension for injection multidose vials,40506711000001109,VMP,1404000ATAAAVAV
+40520611000001105,Generic COVID-19 Vaccine Moderna (mRNA-1273.529) 50micrograms/0.25ml dose solution for injection multidose vials,40520611000001105,VMP,1404000ATAAAWAW
+40557211000001108,Generic Comirnaty COVID-19 mRNA Vaccine ready to use 30micrograms/0.3ml dose dispersion for injection multidose vials,40557211000001108,VMP,1404000ATAAAXAX
+40658411000001104,Generic COVID-19 Vaccine Moderna (mRNA-1273.214) 50micrograms/0.5ml dose dispersion for injection vials,40658411000001104,VMP,1404000ATAAAYAY
+40713711000001104,"Generic COVID-19 Vaccine Convidecia (Adenovirus Type 5 Vector [recombinant]) 40,000,000,000 viral particles/0.5ml dose solution for injection vials",40713711000001104,VMP,1404000ATAAAZAZ
+40813111000001102,Generic COVID-19 Vaccine Spikevax 0 (Zero)/O (Omicron) 0.1mg/ml dispersion for injection multidose vials,40813111000001102,VMP,1404000ATAABABA
+40859611000001101,Generic Comirnaty Original/Omicron BA.1 COVID-19 mRNA Vaccine 15micrograms/15micrograms/0.3ml dose dispersion for injection multidose vials,40859611000001101,VMP,1404000ATAABBBB
+40872511000001107,Generic COVID-19 Vaccine VidPrevtyn Beta (CoV2 preS dTM monovalent B.1.351 [recombinant adjuvanted]) 5micrograms/0.5ml dose solution and emulsion for emulsion for injection multidose vials,40872511000001107,VMP,1404000ATAABCBC
+40872611000001106,Generic COVID-19 Vaccine Sanofi (CoV2 preS dTM bivalent D614+B.1.351 [recombinant adjuvanted]) 2.5micrograms/2.5micrograms/0.5ml dose emulsion for injection multidose vials,40872611000001106,VMP,1404000ATAABDBD
+41179211000001100,Generic Comirnaty Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.2ml dose concentrate for dispersion for injection multidose vials,41179211000001100,VMP,1404000ATAABEBE
+41238811000001106,Generic Comirnaty Original/Omicron BA.4-5 COVID-19 mRNA Vaccine 15micrograms/15micrograms/0.3ml dose dispersion for injection multidose vials,41238811000001106,VMP,1404000ATAABFBF
+41344311000001100,Generic COVID-19 Vaccine Spikevax Original/Omicron BA.4/BA.5 dispersion for injection 0.1mg/ml multidose vials,41344311000001100,VMP,1404000ATAABGBG
+41779711000001103,"Generic COVID-19 Vaccine Bimervax (recombinant, adjuvanted) 40micrograms/0.5ml dose emulsion for injection multidose vials",41779711000001103,VMP,1404000ATAABHBH
+41823011000001100,Generic COVID-19 Vaccine Moderna (mRNA-1273.222) 50micrograms/0.5ml dose solution for injection vials,41823011000001100,VMP,1404000ATAABIBI
+41823411000001109,Generic COVID-19 Vaccine Moderna (mRNA-1283.222) 10micrograms/0.2ml dose solution for injection vials,41823411000001109,VMP,1404000ATAABJBJ
+42029111000001101,Generic Spikevax XBB.1.5 COVID-19 mRNA Vaccine 0.1mg/1ml dispersion for injection multidose vials,42029111000001101,VMP,1404000ATAABKBK
+42029211000001107,Generic Comirnaty Omicron XBB.1.5 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection multidose vials,42029211000001107,VMP,1404000ATAABLBL
+42118211000001100,Generic Comirnaty Omicron XBB.1.5 Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.3ml dose dispersion for injection multidose vials,42118211000001100,VMP,1404000ATAABMBM
+42118311000001108,Generic Comirnaty Omicron XBB.1.5 Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.2ml dose concentrate for dispersion for injection multidose vials,42118311000001108,VMP,1404000ATAABNBN
+42646211000001108,"Generic Nuvaxovid XBB.1.5 COVID-19 Vaccine (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection multidose vials",42646211000001108,VMP,1404000ATAABPBP
+42683211000001105,Generic Comirnaty Omicron XBB.1.5 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection single dose vials,42683211000001105,VMP,1404000ATAABQBQ
+42986311000001105,Generic Spikevax JN.1 COVID-19 mRNA Vaccine 0.1mg/ml dispersion for injection multidose vials,42986311000001105,VMP,1404000ATAABRBR
+43113511000001103,Generic Comirnaty JN.1 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection multidose vials,43113511000001103,VMP,1404000ATAABSBS
+43113611000001104,Generic Comirnaty JN.1 Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.3ml dose dispersion for injection single dose vials,43113611000001104,VMP,1404000ATAABTBT
+43113711000001108,Generic Comirnaty JN.1 Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.3ml dose dispersion for injection multidose vials,43113711000001108,VMP,1404000ATAABUBU
+43726311000001100,Generic Comirnaty JN.1 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection pre-filled syringes,43726311000001100,VMP,1404000ATAABVBV
+43907711000001103,Generic Spikevax JN.1 COVID-19 mRNA Vaccine 50micrograms/0.5ml dose dispersion for injection pre-filled syringes,43907711000001103,VMP,1404000ATAABWBW
+44146311000001106,Generic Comirnaty KP.2 adults and adolescents from 12 years COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection multidose vials,44146311000001106,VMP,1404000ATAABXBX
+44493611000001102,"Generic Nuvaxovid JN.1 COVID-19 Vaccine (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection vials",44493611000001102,VMP,1404000ATAABYBY
+44931111000001103,Generic Comirnaty KP.2 adults and adolescents from 12 years COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection pre-filled syringes,44931111000001103,VMP,1404000ATAABZBZ
+45354511000001107,Generic Comirnaty LP.8.1 Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.3ml dose dispersion for injection multidose vials,45354511000001107,VMP,1404000ATAACACA
+45354411000001108,Generic Comirnaty LP.8.1 Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.3ml dose dispersion for injection single dose vials,45354411000001108,VMP,1404000ATAACBCB
+45405911000001104,Generic Comirnaty LP.8.1 adults and adolescents from 12 years COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection pre-filled syringes,45405911000001104,VMP,1404000ATAACCCC
+45531311000001101,"Generic Nuvaxovid JN.1 COVID-19 Vaccine (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection pre-filled syringes",45531311000001101,VMP,1404000ATAACDCD
+45569411000001104,Generic Spikevax LP.8.1 COVID-19 mRNA Vaccine 0.1mg/1ml dispersion for injection multidose vials,45569411000001104,VMP,1404000ATAACECE
+39114911000001105,"COVID-19 Vaccine Vaxzevria (ChAdOx1 S [recombinant]) not less than 2.5x100,000,000 infectious units/0.5ml dose suspension for injection multidose vials",39114911000001105,AMP,1404000ATBBAAAA
+39230211000001104,COVID-19 Vaccine Janssen (Ad26.COV2-S [recombinant]) 0.5ml dose suspension for injection multidose vials,39230211000001104,AMP,1404000ATBCAAAB
+39826711000001101,COVID-19 Vaccine Medicago (CoVLP) 3.75micrograms/0.5ml dose emulsion for injection multidose vials,39826711000001101,AMP,1404000ATBDAAAC
+39473011000001103,"COVID-19 Vaccine Nuvaxovid (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection multidose vials",39473011000001103,AMP,1404000ATBEAAAD
+42645911000001106,"Nuvaxovid XBB.1.5 COVID-19 Vaccine (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection multidose vials",42645911000001106,AMP,1404000ATBEABBP
+44458011000001108,"Nuvaxovid JN.1 COVID-19 Vaccine (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection vials",44458011000001108,AMP,1404000ATBEACBY
+45530411000001104,"Nuvaxovid JN.1 COVID-19 Vaccine (recombinant, adjuvanted) 5micrograms/0.5ml dose dispersion for injection pre-filled syringes",45530411000001104,AMP,1404000ATBEADCD
+39373511000001104,COVID-19 Vaccine Valneva (inactivated adjuvanted whole virus) 40antigen units/0.5ml dose suspension for injection multidose vials,39373511000001104,AMP,1404000ATBFAAAE
+39115611000001103,Comirnaty COVID-19 mRNA Vaccine 30micrograms/0.3ml dose concentrate for dispersion for injection multidose vials,39115611000001103,AMP,1404000ATBGAAAF
+40384611000001108,Comirnaty Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.2ml dose concentrate for dispersion for injection multidose vials,40384611000001108,AMP,1404000ATBGABAT
+40556911000001102,Comirnaty COVID-19 mRNA Vaccine ready to use 30micrograms/0.3ml dose dispersion for injection multidose vials,40556911000001102,AMP,1404000ATBGACAX
+40851611000001102,Comirnaty Original/Omicron BA.1 COVID-19 mRNA Vaccine 15micrograms/15micrograms/0.3ml dose dispersion for injection multidose vials,40851611000001102,AMP,1404000ATBGADBB
+41178911000001101,Comirnaty Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.2ml dose concentrate for dispersion for injection multidose vials,41178911000001101,AMP,1404000ATBGAEBE
+41239511000001102,Comirnaty Original/Omicron BA.4-5 COVID-19 mRNA Vaccine 15micrograms/15micrograms/0.3ml dose dispersion for injection multidose vials,41239511000001102,AMP,1404000ATBGAFBF
+42020711000001107,Comirnaty Omicron XBB.1.5 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection multidose vials,42020711000001107,AMP,1404000ATBGAGBL
+42098011000001100,Comirnaty Omicron XBB.1.5 Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.3ml dose dispersion for injection multidose vials,42098011000001100,AMP,1404000ATBGAHBM
+42098911000001101,Comirnaty Omicron XBB.1.5 Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.2ml dose concentrate for dispersion for injection multidose vials,42098911000001101,AMP,1404000ATBGAIBN
+42659911000001106,Comirnaty Omicron XBB.1.5 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection single dose vials,42659911000001106,AMP,1404000ATBGAJBQ
+43111411000001101,Comirnaty JN.1 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection multidose vials,43111411000001101,AMP,1404000ATBGAKBS
+43112711000001100,Comirnaty JN.1 Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.3ml dose dispersion for injection single dose vials,43112711000001100,AMP,1404000ATBGALBT
+43113211000001101,Comirnaty JN.1 Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.3ml dose concentrate for dispersion for injection multidose vials,43113211000001101,AMP,1404000ATBGAMBU
+43471411000001105,Comirnaty JN.1 COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection pre-filled syringes,43471411000001105,AMP,1404000ATBGANBV
+44145611000001106,Comirnaty KP.2 adults and adolescents from 12 years COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection multidose vials,44145611000001106,AMP,1404000ATBGAPBX
+44925011000001104,Comirnaty KP.2 adults and adolescents from 12 years COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection pre-filled syringes,44925011000001104,AMP,1404000ATBGAQBZ
+45352711000001107,Comirnaty LP.8.1 Children 6 months - 4 years COVID-19 mRNA Vaccine 3micrograms/0.3ml dose concentrate for dispersion for injection multidose vials,45352711000001107,AMP,1404000ATBGARCA
+45353111000001100,Comirnaty LP.8.1 Children 5-11 years COVID-19 mRNA Vaccine 10micrograms/0.3ml dose dispersion for injection single dose vials,45353111000001100,AMP,1404000ATBGASCB
+45405411000001107,Comirnaty LP.8.1 adults and adolescents from 12 years COVID-19 mRNA Vaccine 30micrograms/0.3ml dose dispersion for injection pre-filled syringes,45405411000001107,AMP,1404000ATBGATCC
+39326911000001101,Spikevax COVID-19 mRNA (nucleoside modified) Vaccine 0.1mg/0.5ml dose dispersion for injection multidose vials,39326911000001101,AMP,1404000ATBHAAAG
+40801911000001102,COVID-19 Vaccine Spikevax 0 (Zero)/O (Omicron) 0.1mg/ml dispersion for injection multidose vials,40801911000001102,AMP,1404000ATBHABBA
+41343811000001106,COVID-19 Vaccine Spikevax Original/Omicron BA.4/BA.5 dispersion for injection 0.1mg/ml multidose vials,41343811000001106,AMP,1404000ATBHACBG
+42023311000001102,Spikevax XBB.1.5 COVID-19 mRNA Vaccine 0.1mg/1ml dispersion for injection multidose vials,42023311000001102,AMP,1404000ATBHADBK
+42985911000001104,Spikevax JN.1 COVID-19 mRNA Vaccine 0.1mg/ml dispersion for injection multidose vials,42985911000001104,AMP,1404000ATBHAEBR
+43870811000001108,Spikevax JN.1 COVID-19 mRNA Vaccine 50micrograms/0.5ml dose dispersion for injection pre-filled syringes,43870811000001108,AMP,1404000ATBHAFBW
+45568111000001102,Spikevax LP.8.1 COVID-19 mRNA Vaccine 0.1mg/1ml dispersion for injection multidose vials,45568111000001102,AMP,1404000ATBHAGCE
+40306411000001101,CoronaVac COVID-19 Vaccine (adjuvanted) 600U/0.5ml dose suspension for injection vials,40306411000001101,AMP,1404000ATBIAAAH
+40332311000001101,COVID-19 Vaccine Covaxin (NIV-2020-770 inactivated) 6micrograms/0.5ml dose suspension for injection multidose vials,40332311000001101,AMP,1404000ATBJAAAI
+40332711000001102,COVID-19 Vaccine Covaxin (NIV-2020-770 inactivated) 6micrograms/0.5ml dose suspension for injection vials,40332711000001102,AMP,1404000ATBJABAJ
+40331911000001106,COVID-19 Vaccine Sinopharm BIBP (inactivated adjuvanted) 6.5U/0.5ml dose suspension for injection pre-filled syringes,40331911000001106,AMP,1404000ATBKAAAK
+40331611000001100,COVID-19 Vaccine Sinopharm BIBP (inactivated adjuvanted) 6.5U/0.5ml dose suspension for injection vials,40331611000001100,AMP,1404000ATBKABAL
+40348011000001102,"COVID-19 Vaccine Covishield (ChAdOx1 S [recombinant]) 5x10,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40348011000001102,AMP,1404000ATBLAAAM
+40362511000001102,"COVID-19 Vaccine Covishield (ChAdOx1 S [recombinant]) 5x10,000,000,000 viral particles/0.5ml dose solution for injection vials",40362511000001102,AMP,1404000ATBLABAN
+40387411000001100,"COVID-19 Vaccine Sputnik V Component I (recombinant serotype 26 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40387411000001100,AMP,1404000ATBMAAAP
+40385711000001100,"COVID-19 Vaccine Sputnik V Component I (recombinant serotype 26 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection vials",40385711000001100,AMP,1404000ATBMABAQ
+40387711000001106,"COVID-19 Vaccine Sputnik V Component II (recombinant serotype 5 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40387711000001106,AMP,1404000ATBMACAR
+40387111000001105,"COVID-19 Vaccine Sputnik V Component II (recombinant serotype 5 adenoviral particles) 100,000,000,000 viral particles/0.5ml dose solution for injection vials",40387111000001105,AMP,1404000ATBMADAS
+40402411000001109,"COVID-19 Vaccine AZD2816 AstraZeneca (ChAdOx1 nCOV-19) 3.5x10,000,000,000 viral particles/0.5ml dose solution for injection multidose vials",40402411000001109,AMP,1404000ATBNAAAU
+40483111000001109,COVID-19 Vaccine Covovax (adjuvanted) 5micrograms/0.5ml dose suspension for injection multidose vials,40483111000001109,AMP,1404000ATBPAAAD
+40506311000001105,COVID-19 Vaccine Sanofi (CoV2 preS dTM monovalent D614 [recombinant]) 5micrograms/0.5ml dose suspension for injection multidose vials,40506311000001105,AMP,1404000ATBQAAAV
+40872011000001104,COVID-19 Vaccine VidPrevtyn Beta (CoV2 preS dTM monovalent B.1.351 [recombinant adjuvanted]) 5micrograms/0.5ml dose solution and emulsion for emulsion for injection multidose vials,40872011000001104,AMP,1404000ATBQABBC
+40872311000001101,COVID-19 Vaccine Sanofi (CoV2 preS dTM bivalent D614+B.1.351 [recombinant adjuvanted]) 2.5micrograms/2.5micrograms/0.5ml dose emulsion for injection multidose vials,40872311000001101,AMP,1404000ATBQACBD
+40520411000001107,COVID-19 Vaccine Moderna (mRNA-1273.529) 50micrograms/0.25ml dose solution for injection multidose vials,40520411000001107,AMP,1404000ATBRAAAW
+40658111000001109,COVID-19 Vaccine Moderna (mRNA-1273.214) 50micrograms/0.5ml dose dispersion for injection vials,40658111000001109,AMP,1404000ATBRABAY
+41822811000001103,COVID-19 Vaccine Moderna (mRNA-1273.222) 50micrograms/0.5ml dose solution for injection vials,41822811000001103,AMP,1404000ATBRACBI
+41823211000001105,COVID-19 Vaccine Moderna (mRNA-1283.222) 10micrograms/0.2ml dose solution for injection vials,41823211000001105,AMP,1404000ATBRADBJ
+40712911000001109,"COVID-19 Vaccine Convidecia (Adenovirus Type 5 Vector [recombinant]) 40,000,000,000 viral particles/0.5ml dose solution for injection vials",40712911000001109,AMP,1404000ATBSAAAZ
+41780111000001104,"COVID-19 Vaccine Bimervax (recombinant, adjuvanted) 40micrograms/0.5ml dose emulsion for injection multidose vials",41780111000001104,AMP,1404000ATBTAABH
+10907811000001105,Anthrax vaccine suspension for injection 0.5ml ampoules,10907811000001105,VMP,1404000AUAAAAAA
+10908011000001103,Anthrax vaccine (alum precipitated sterile filtrate) suspension for injection 0.5ml ampoules,10908011000001103,AMP,1404000AUAAAAAA
+36831111000001101,Anthrax vaccine suspension for injection 5ml multidose vials,36831111000001101,VMP,1404000AUAAABAB
+36831411000001106,BioThrax suspension for injection 5ml multidose vials,36831411000001106,AMP,1404000AUBBAAAB
+42096111000001103,"Dengue tetravalent vaccine (live, attenuated) powder and solvent for solution for injection 0.5ml pre-filled syringes",42096111000001103,VMP,1404000AVAAAAAA
+42092311000001100,Qdenga vaccine powder and solvent for solution for injection 0.5ml pre-filled syringes,42092311000001100,AMP,1404000AVBBAAAA
+42237011000001102,"Respiratory Syncytial Virus (RSV) vaccine (recombinant, adjuvanted) powder and suspension for suspension for injection 0.5ml vials",42237011000001102,VMP,1404000AWAAAAAA
+42626711000001103,"Respiratory Syncytial Virus (RSV) vaccine (bivalent, recombinant) powder and solvent for solution for injection 0.5ml vials",42626711000001103,VMP,1404000AWAAABAB
+42223111000001107,Arexvy vaccine powder and suspension for suspension for injection 0.5ml vials,42223111000001107,AMP,1404000AWBBAAAA
+42605811000001109,Abrysvo vaccine powder and solvent for solution for injection 0.5ml vials,42605811000001109,AMP,1404000AWBCAAAB
+45150711000001101,"Adjuvanted zoonotic influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",45150711000001101,VMP,1404000AXAAAAAA
+45150111000001102,"Adjuvanted zoonotic influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",45150111000001102,AMP,1404000AXAAAAAA
+45283311000001103,Chikungunya vaccine (live) powder and solvent for solution for injection 0.5ml vials,45283311000001103,VMP,1404000AYAAAAAA
+45436011000001102,"Chikungunya vaccine (recombinant, adsorbed) suspension for injection 0.8ml pre-filled syringes",45436011000001102,VMP,1404000AYAAABAB
+45276011000001100,Ixchiq vaccine powder and solvent for solution for injection 0.5ml vials,45276011000001100,AMP,1404000AYBBAAAA
+45421311000001105,Vimkunya vaccine suspension for injection 0.8ml pre-filled syringes,45421311000001105,AMP,1404000AYBCAAAB
+45481611000001108,"Measles, Mumps, Rubella and Varicella vaccine (live) powder and solvent for suspension for injection 0.5ml pre-filled syringes",45481611000001108,VMP,1404000AZAAAAAA
+45531511000001107,"Measles, Mumps, Rubella and Varicella vaccine (live) powder and solvent for solution for injection 0.5ml pre-filled syringes",45531511000001107,VMP,1404000AZAAABAB
+45480711000001107,ProQuad vaccine powder and solvent for suspension for injection 0.5ml pre-filled syringes,45480711000001107,AMP,1404000AZBBAAAA
+45525711000001102,Priorix Tetra vaccine powder and solvent for solution for injection 0.5ml pre-filled syringes,45525711000001102,AMP,1404000AZBCAAAB
+9324711000001105,Bacillus Calmette-Guerin vaccine powder and solvent for suspension for injection vials,9324711000001105,VMP,1404000C0AAAAAA
+9316611000001101,Bacillus Calmette-Guerin vaccine powder and solvent for suspension for injection vials,9316611000001101,AMP,1404000C0AAAAAA
+33523611000001101,Bacillus Calmette-Guerin vaccine powder and solvent for suspension for injection ampoules,33523611000001101,VMP,1404000C0AAAFAF
+37247711000001104,Bacillus Calmette-Guerin vaccine powder for suspension for injection 1ml vials,37247711000001104,VMP,1404000C0AAAGAG
+33513711000001100,InterVax BCG vaccine powder and solvent for suspension for injection ampoules,33513711000001100,AMP,1404000C0BCAAAF
+37240111000001101,BCG Vaccine AJV powder for suspension for injection 1ml vials,37240111000001101,AMP,1404000C0BDAAAG
+37240411000001106,Diluted Sauton AJV solvent for suspension for injection 1ml vials,37240411000001106,AMP,1404000C0BEAAA0
+5191011000001100,"Cholera vaccine (inactivated, oral) effervescent powder and suspension for oral suspension",5191011000001100,VMP,1404000E0AAAJAJ
+41621211000001101,"Cholera vaccine (recombinant, live, oral) effervescent powder and powder for oral suspension",41621211000001101,VMP,1404000E0AAAKAK
+5185911000001103,Dukoral cholera vaccine effervescent powder and suspension for oral suspension,5185911000001103,AMP,1404000E0BFAAAJ
+41610811000001100,Vaxchora vaccine effervescent powder and powder for oral suspension,41610811000001100,AMP,1404000E0BGAAAK
+35369211000001101,Diphtheria / Tetanus vaccine (adsorbed) for adults and adolescents suspension for injection 0.5ml pre-filled syringes,35369211000001101,VMP,1404000F0AAARAR
+4702311000001106,Diphtheria / Tetanus / Pertussis (acellular component) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,4702311000001106,VMP,1404000F0AAAVAV
+7386611000001107,Diphtheria / Tetanus / Poliomyelitis (inactivated) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,7386611000001107,VMP,1404000F0AAAWAW
+8888711000001107,Diphtheria (low dose) / Tetanus / Pertussis (acellular component) / Poliomyelitis (inactivated) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,8888711000001107,VMP,1404000F0AAAXAX
+34769511000001105,Diphtheria / Tetanus / Pertussis (acellular component) / Hepatitis B (surface antigen) / Poliomyelitis (inactivated) / Haemophilus type b conjugate vaccine (adsorbed) powder and suspension for suspension for injection 0.5ml pre-filled syringes,34769511000001105,VMP,1404000F0AAAZAZ
+8100611000001109,Diphtheria / Tetanus / Pertussis (acellular component) / Poliomyelitis (inactivated) / Haemophilus type b conjugate vaccine (adsorbed) suspension for injection 0.5ml vials,8100611000001109,VMP,1404000F0AABABA
+10795711000001100,Diphtheria / Tetanus / Pertussis (acellular component) / Poliomyelitis (inactivated) / Haemophilus type b conjugate vaccine (adsorbed) powder and suspension for suspension for injection 0.5ml pre-filled syringes,10795711000001100,VMP,1404000F0AABBBB
+8153411000001106,Diphtheria / Tetanus / Pertussis (acellular component) / Poliomyelitis (inactivated) vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,8153411000001106,VMP,1404000F0AABBBB
+39494911000001105,Diphtheria / Tetanus / Pertussis (acellular component) / Hepatitis B (surface antigen) / Poliomyelitis (inactivated) / Haemophilus type b conjugate vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,39494911000001105,VMP,1404000F0AABCBC
+42718011000001102,"Diphtheria / Tetanus / Pertussis (acellular component) vaccine (adsorbed, reduced antigen(s) content) suspension for injection 0.5ml pre-filled syringes",42718011000001102,VMP,1404000F0AABDBD
+2984011000001101,Diftavax vaccine suspension for injection 0.5ml pre-filled syringes,2984011000001101,AMP,1404000F0BJAAAR
+4697711000001102,Infanrix vaccine suspension for injection 0.5ml pre-filled syringes,4697711000001102,AMP,1404000F0BKAAAV
+7374311000001101,Revaxis vaccine suspension for injection 0.5ml pre-filled syringes,7374311000001101,AMP,1404000F0BLAAAW
+8882411000001103,Repevax vaccine suspension for injection 0.5ml pre-filled syringes,8882411000001103,AMP,1404000F0BMAAAX
+8426011000001105,Infanrix-IPV vaccine suspension for injection 0.5ml pre-filled syringes,8426011000001105,AMP,1404000F0BNAABB
+10776511000001109,Infanrix-IPV + Hib vaccine powder and suspension for suspension for injection 0.5ml pre-filled syringes,10776511000001109,AMP,1404000F0BNABBB
+26267211000001100,Boostrix-IPV suspension for injection 0.5ml pre-filled syringes,26267211000001100,AMP,1404000F0BPAAAX
+34765811000001105,Infanrix Hexa vaccine powder and suspension for suspension for injection 0.5ml pre-filled syringes,34765811000001105,AMP,1404000F0BQAAAZ
+8088811000001100,Pediacel vaccine suspension for injection 0.5ml vials,8088811000001100,AMP,1404000F0BRAABA
+39367111000001105,Vaxelis vaccine suspension for injection 0.5ml pre-filled syringes,39367111000001105,AMP,1404000F0BSAABC
+42707511000001109,Adacel vaccine suspension for injection 0.5ml pre-filled syringes,42707511000001109,AMP,1404000F0BTAABD
+35369311000001109,Hepatitis B (rDNA) 10micrograms/0.5ml vaccine suspension for injection vials,35369311000001109,VMP,1404000G0AAAAAA
+35369411000001102,Hepatitis B (rDNA) 20micrograms/1ml vaccine suspension for injection vials,35369411000001102,VMP,1404000G0AAABAB
+36055711000001103,Hepatitis B (rDNA) 20micrograms/1ml vaccine suspension for injection pre-filled syringes,36055711000001103,VMP,1404000G0AAACAC
+3486911000001104,Hepatitis B (rDNA) 10micrograms/1ml vaccine suspension for injection vials,3486911000001104,VMP,1404000G0AAADAD
+10774411000001102,Hepatitis B (rDNA) 10micrograms/1ml vaccine suspension for injection pre-filled syringes,10774411000001102,VMP,1404000G0AAAEAE
+10774511000001103,Hepatitis B (rDNA) 5micrograms/0.5ml vaccine suspension for injection pre-filled syringes,10774511000001103,VMP,1404000G0AAAFAF
+3486811000001109,Hepatitis B (rDNA) 40micrograms/1ml vaccine suspension for injection vials,3486811000001109,VMP,1404000G0AAAGAG
+4139611000001109,Hepatitis B (rDNA) 5micrograms/0.5ml vaccine suspension for injection vials,4139611000001109,VMP,1404000G0AAAHAH
+3487011000001100,Hepatitis B (rDNA) 10micrograms/0.5ml vaccine suspension for injection pre-filled syringes,3487011000001100,VMP,1404000G0AAAIAI
+9564011000001101,Hepatitis B (rDNA) 20micrograms/0.5ml vaccine suspension for injection pre-filled syringes,9564011000001101,VMP,1404000G0AAAJAJ
+42096311000001101,"Hepatitis B vaccine (recombinant, adsorbed) 10micrograms/1ml suspension for injection vials",42096311000001101,VMP,1404000G0AAAKAK
+2988811000001104,Engerix B 20micrograms/1ml vaccine suspension for injection vials,2988811000001104,AMP,1404000G0BCAAAB
+2990211000001104,Engerix B 10micrograms/0.5ml vaccine suspension for injection vials,2990211000001104,AMP,1404000G0BCABAA
+2991611000001107,Engerix B 20micrograms/1ml vaccine suspension for injection pre-filled syringes,2991611000001107,AMP,1404000G0BCACAC
+3020511000001106,Engerix B 10micrograms/0.5ml vaccine suspension for injection pre-filled syringes,3020511000001106,AMP,1404000G0BCADAI
+4130711000001107,HBvaxPRO 5micrograms/0.5ml vaccine suspension for injection vials,4130711000001107,AMP,1404000G0BEAAAH
+2985811000001108,HBvaxPRO 10micrograms/1ml vaccine suspension for injection vials,2985811000001108,AMP,1404000G0BEABAD
+2987811000001103,HBvaxPRO 40micrograms/1ml vaccine suspension for injection vials,2987811000001103,AMP,1404000G0BEACAG
+10751711000001107,HBVAXPRO 5micrograms/0.5ml vaccine suspension for injection pre-filled syringes,10751711000001107,AMP,1404000G0BEADAF
+10752011000001102,HBVAXPRO 10micrograms/1ml vaccine suspension for injection pre-filled syringes,10752011000001102,AMP,1404000G0BEAEAE
+9556411000001105,Fendrix 20micrograms/0.5ml vaccine suspension for injection pre-filled syringes,9556411000001105,AMP,1404000G0BGAAAJ
+42079411000001107,PreHevbri 10micrograms/1ml suspension for injection vials,42079411000001107,AMP,1404000G0BHAAAK
+39716611000001104,"Influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",39716611000001104,VMP,1404000H0AAAFAF
+10309511000001105,"Influenza vaccine (surface antigen, inactivated, virosome) suspension for injection 0.5ml pre-filled syringes",10309511000001105,VMP,1404000H0AAAFAF
+40085011000001101,"Cell-based quadrivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",40085011000001101,AMP,1404000H0AAAFAF
+3252611000001103,"Influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",3252611000001103,AMP,1404000H0AAAFAF
+9519711000001102,"Influenza vaccine (split virion, inactivated) suspension for injection 0.25ml pre-filled syringes",9519711000001102,VMP,1404000H0AAAGAG
+9509211000001106,"Influenza vaccine (split virion, inactivated) suspension for injection 0.25ml pre-filled syringes",9509211000001106,AMP,1404000H0AAAGAG
+15474011000001107,"Influenza vaccine (split virion, inactivated) 9microgram strain suspension for injection 0.1ml pre-filled syringes",15474011000001107,VMP,1404000H0AAAHAH
+15507511000001109,"Influenza vaccine (split virion, inactivated) 15microgram strain suspension for injection 0.1ml pre-filled syringes",15507511000001109,VMP,1404000H0AAAIAI
+19821411000001103,Quadrivalent influenza vaccine (live attenuated) nasal suspension 0.2ml unit dose,19821411000001103,VMP,1404000H0AAAJAJ
+39716811000001100,"Influenza vaccine (split virion, inactivated) suspension for injection 0.5ml pre-filled syringes",39716811000001100,VMP,1404000H0AAAKAK
+10133911000001103,"Influenza vaccine (split virion, inactivated) suspension for injection 0.5ml pre-filled syringes",10133911000001103,AMP,1404000H0AAAKAK
+11278411000001109,"Influenza vaccine (split virion, inactivated) suspension for injection 0.5ml pre-filled syringes",11278411000001109,AMP,1404000H0AAAKAK
+3244411000001106,"Influenza vaccine (split virion, inactivated) suspension for injection 0.5ml pre-filled syringes",3244411000001106,AMP,1404000H0AAAKAK
+36755311000001100,"Trivalent influenza vaccine (split virion, inactivated) High Dose suspension for injection 0.5ml pre-filled syringes",36755311000001100,VMP,1404000H0AAALAL
+37531311000001101,"Adjuvanted trivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",37531311000001101,VMP,1404000H0AAAMAM
+43207711000001104,"Adjuvanted trivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",43207711000001104,AMP,1404000H0AAAMAM
+37547211000001103,"Adjuvanted trivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml prefilled syringes",37547211000001103,AMP,1404000H0AAAMAM
+38973511000001106,"Adjuvanted quadrivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",38973511000001106,VMP,1404000H0AAANAN
+40085311000001103,"Adjuvanted quadrivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",40085311000001103,AMP,1404000H0AAANAN
+39126711000001108,Quadrivalent influenza vaccine (recombinant) solution for injection 0.5ml pre-filled syringes,39126711000001108,VMP,1404000H0AAAPAP
+42894611000001103,"Influenza vaccine (split virion, inactivated) suspension for injection 0.7ml pre-filled syringes",42894611000001103,VMP,1404000H0AAAQAQ
+43208311000001102,"Trivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",43208311000001102,VMP,1404000H0AAARAR
+43207411000001105,"Cell-based trivalent influenza vaccine (surface antigen, inactivated) suspension for injection 0.5ml pre-filled syringes",43207411000001105,AMP,1404000H0AAARAR
+43292711000001104,Trivalent influenza vaccine (live attenuated) nasal suspension 0.2ml unit dose,43292711000001104,VMP,1404000H0AAASAS
+45195111000001103,Trivalent influenza vaccine (recombinant) solution for injection 0.5ml pre-filled syringes,45195111000001103,VMP,1404000H0AAATAT
+45195011000001104,"Trivalent Influenza vaccine (split virion, inactivated) suspension for injection 0.5ml pre-filled syringes",45195011000001104,VMP,1404000H0AAAUAU
+3249511000001109,Fluvirin vaccine suspension for injection 0.5ml pre-filled syringes,3249511000001109,AMP,1404000H0BBAAAF
+3255011000001100,Influvac Sub-unit vaccine suspension for injection 0.5ml pre-filled syringes,3255011000001100,AMP,1404000H0BCAAAF
+35727111000001109,Influvac sub-unit Tetra vaccine suspension for injection 0.5ml pre-filled syringes,35727111000001109,AMP,1404000H0BCADAF
+3245911000001104,Fluarix vaccine suspension for injection 0.5ml pre-filled syringes,3245911000001104,AMP,1404000H0BFAAAK
+3247011000001105,Begrivac vaccine suspension for injection 0.5ml pre-filled syringes,3247011000001105,AMP,1404000H0BGAAAK
+3255311000001102,Agrippal vaccine suspension for injection 0.5ml pre-filled syringes,3255311000001102,AMP,1404000H0BHAAAF
+10306611000001101,Inflexal V vaccine suspension for injection 0.5ml pre-filled syringes,10306611000001101,AMP,1404000H0BIAAAF
+4365711000001104,Mastaflu vaccine suspension for injection 0.5ml pre-filled syringes,4365711000001104,AMP,1404000H0BJAAAF
+10306411000001104,Invivac vaccine suspension for injection 0.5ml pre-filled syringes,10306411000001104,AMP,1404000H0BKAAAF
+9511411000001107,Enzira vaccine suspension for injection 0.5ml pre-filled syringes,9511411000001107,AMP,1404000H0BLAAAK
+10455811000001107,Viroflu vaccine suspension for injection 0.5ml pre-filled syringes,10455811000001107,AMP,1404000H0BMAAAF
+10859911000001105,Imuvac vaccine suspension for injection 0.5ml pre-filled syringes,10859911000001105,AMP,1404000H0BNAAAF
+15382311000001101,Optaflu vaccine suspension for injection 0.5ml pre-filled syringes,15382311000001101,AMP,1404000H0BPAAAF
+15454511000001101,Intanza 9microgram strain vaccine suspension for injection 0.1ml pre-filled syringes,15454511000001101,AMP,1404000H0BQAAAH
+15506511000001107,Intanza 15microgram strain vaccine suspension for injection 0.1ml pre-filled syringes,15506511000001107,AMP,1404000H0BQABAI
+19820511000001106,Fluenz vaccine nasal suspension 0.2ml unit dose,19820511000001106,AMP,1404000H0BRAAAJ
+27114211000001105,Fluenz Tetra vaccine nasal suspension 0.2ml unit dose,27114211000001105,AMP,1404000H0BRABAJ
+20292211000001109,Preflucel vaccine suspension for injection 0.5ml pre-filled syringes,20292211000001109,AMP,1404000H0BSAAAK
+22628411000001107,Influvac Desu vaccine suspension for injection 0.5ml pre-filled syringes,22628411000001107,AMP,1404000H0BTAAAF
+22704311000001109,Fluarix Tetra vaccine suspension for injection 0.5ml pre-filled syringes,22704311000001109,AMP,1404000H0BUAAAK
+30935711000001104,FluMist Quadrivalent vaccine nasal suspension 0.2ml unit dose,30935711000001104,AMP,1404000H0BVAAAJ
+34680411000001107,"Quadrivalent influenza vaccine (split virion, inactivated) suspension for injection 0.5ml pre-filled syringes",34680411000001107,AMP,1404000H0BWAAAK
+42893311000001106,"Quadrivalent influenza vaccine (split virion, inactivated) High-Dose suspension for injection 0.7ml pre-filled syringes",42893311000001106,AMP,1404000H0BWABAQ
+37514711000001105,Fluad vaccine suspension for injection 0.5ml pre-filled syringes,37514711000001105,AMP,1404000H0BXAAAM
+35726811000001104,Influenza Tetra MYL vaccine suspension for injection 0.5ml pre-filled syringes,35726811000001104,AMP,1404000H0BYAAAF
+35727411000001104,Influenza MYL vaccine suspension for injection 0.5ml pre-filled syringes,35727411000001104,AMP,1404000H0BYABAF
+45354911000001100,Influenza TIV MYL vaccine suspension for injection 0.5ml pre-filled syringes,45354911000001100,AMP,1404000H0BYACAR
+36509011000001106,Flucelvax Tetra vaccine suspension for injection 0.5ml pre-filled syringes,36509011000001106,AMP,1404000H0BZAAAF
+36754111000001101,"Trivalent influenza vaccine (split virion, inactivated) High Dose suspension for injection 0.5ml pre-filled syringes",36754111000001101,AMP,1404000H0CBAAAL
+38973211000001108,Fluad Tetra vaccine suspension for injection 0.5ml pre-filled syringes,38973211000001108,AMP,1404000H0CCAAAN
+39121211000001109,Flublok Quadrivalent vaccine (recombinant) solution for injection 0.5ml pre-filled syringes,39121211000001109,AMP,1404000H0CDAAAP
+39566211000001103,Supemtek Quadrivalent vaccine (recombinant) solution for injection 0.5ml pre-filled syringes,39566211000001103,AMP,1404000H0CEAAAP
+45173411000001102,Supemtek Trivalent vaccine (recombinant) solution for injection 0.5ml pre-filled syringes,45173411000001102,AMP,1404000H0CEABAT
+43208811000001106,Fluenz (trivalent) vaccine nasal suspension 0.2ml unit dose,43208811000001106,AMP,1404000H0CFAAAS
+45175511000001104,"Vaxigrip Trivalent influenza vaccine (split virion, inactivated) suspension for injection 0.5ml pre-filled syringes",45175511000001104,AMP,1404000H0CGAAAU
+45353511000001109,"Efluelda Trivalent influenza vaccine (split virion, inactivated) High Dose suspension for injection 0.5ml pre-filled syringes",45353511000001109,AMP,1404000H0CHAAAL
+3439311000001100,Pneumococcal polysaccharide vaccine solution for injection 0.5ml vials,3439311000001100,VMP,1404000L0AAABAB
+34783011000001102,Pneumococcal polysaccharide vaccine solution for injection 0.5ml vials,34783011000001102,AMP,1404000L0AAABAB
+35111211000001108,Pneumococcal polysaccharide vaccine solution for injection 0.5ml vials,35111211000001108,AMP,1404000L0AAABAB
+27396511000001105,Pneumococcal polysaccharide vaccine solution for injection 0.5ml vials,27396511000001105,AMP,1404000L0AAABAB
+3439211000001108,Pneumococcal polysaccharide vaccine solution for injection 0.5ml pre-filled syringes,3439211000001108,VMP,1404000L0AAACAC
+3439111000001102,Pneumococcal polysaccharide conjugated vaccine (adsorbed) suspension for injection 0.5ml vials,3439111000001102,VMP,1404000L0AAAEAE
+10245211000001108,Pneumococcal polysaccharide conjugated vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,10245211000001108,VMP,1404000L0AAAFAF
+45708411000001107,Pneumococcal polysaccharide conjugated vaccine solution for injection 0.5ml pre-filled syringes,45708411000001107,VMP,1404000L0AAAGAG
+3017311000001106,Pneumovax II vaccine solution for injection 0.5ml vials,3017311000001106,AMP,1404000L0BBABAB
+3005011000001103,Pneumovax II vaccine solution for injection 0.5ml pre-filled syringes,3005011000001103,AMP,1404000L0BBACAC
+36461211000001108,Pneumovax 23 solution for injection 0.5ml pre-filled syringes,36461211000001108,AMP,1404000L0BBADAC
+3018111000001105,Pnu-Imune vaccine solution for injection 0.5ml vials,3018111000001105,AMP,1404000L0BDAAAB
+10231211000001106,Prevenar vaccine suspension for injection 0.5ml pre-filled syringes,10231211000001106,AMP,1404000L0BEAAAF
+3021111000001108,Prevenar vaccine suspension for injection 0.5ml vials,3021111000001108,AMP,1404000L0BEABAE
+16649411000001104,Prevenar 13 vaccine suspension for injection 0.5ml pre-filled syringes,16649411000001104,AMP,1404000L0BEACAF
+40600011000001101,Prevenar 20 vaccine suspension for injection 0.5ml pre-filled syringes,40600011000001101,AMP,1404000L0BEADAF
+16660211000001102,Synflorix vaccine suspension for injection 0.5ml pre-filled syringes,16660211000001102,AMP,1404000L0BFAAAF
+40833011000001106,Vaxneuvance vaccine suspension for injection 0.5ml pre-filled syringes,40833011000001106,AMP,1404000L0BHAAAF
+45686411000001102,Capvaxive vaccine solution for injection 0.5ml pre-filled syringes,45686411000001102,AMP,1404000L0BIAAAG
+7661411000001109,Poliomyelitis vaccine (inactivated) suspension for injection 0.5ml pre-filled syringes,7661411000001109,VMP,1404000M0AAAFAF
+7651111000001105,Poliomyelitis vaccine (inactivated) suspension for injection 0.5ml pre-filled syringes,7651111000001105,AMP,1404000M0AAAFAF
+41411711000001102,Generic novel Oral Polio Vaccine (nOPV2) monovalent attenuated type multidose vials,41411711000001102,VMP,1404000M0AAAGAG
+41404811000001109,novel Oral Polio Vaccine (nOPV2) monovalent attenuated type multidose vials,41404811000001109,AMP,1404000M0BBAAAG
+39709311000001104,Rabies vaccine powder and solvent for suspension for injection 1ml vials,39709311000001104,VMP,1404000N0AAAAAA
+33560211000001103,Rabies vaccine powder and solvent for suspension for injection 1ml vials,33560211000001103,AMP,1404000N0AAAAAA
+3304011000001103,Rabies vaccine powder and solvent for suspension for injection 1ml vials,3304011000001103,AMP,1404000N0AAAAAA
+2987111000001105,Rabies vaccine powder and solvent for suspension for injection 1ml vials,2987111000001105,AMP,1404000N0AAAAAA
+8165711000001106,Rabies vaccine powder and solvent for solution for injection 1ml vials,8165711000001106,VMP,1404000N0AAABAB
+8165511000001101,Rabies vaccine powder and solvent for solution for injection 1ml vials,8165511000001101,AMP,1404000N0AAABAB
+28049911000001105,Rabies vaccine powder and solvent for suspension for injection 0.5ml vials,28049911000001105,VMP,1404000N0AAADAD
+34236111000001109,Rabies vaccine powder and solvent for solution for injection 1ml pre-filled syringes,34236111000001109,VMP,1404000N0AAAFAF
+8165311000001107,Rabipur vaccine powder and solvent for solution for injection 1ml vials,8165311000001107,AMP,1404000N0BDAAAB
+34197611000001107,Rabipur vaccine powder and solvent for solution for injection 1ml pre-filled syringes,34197611000001107,AMP,1404000N0BDABAF
+28048011000001101,Verorab powder and solvent for suspension for injection 0.5ml vials,28048011000001101,AMP,1404000N0BGAAAD
+42719911000001106,Verorab powder and solvent for suspension for injection 0.5ml vials,42719911000001106,AMP,1404000N0BGABAD
+4177811000001103,Rubella vaccine powder and solvent for solution for injection 0.5ml vials,4177811000001103,VMP,1404000P0AAAEAE
+4158911000001107,Ervevax vaccine powder and solvent for solution for injection 0.5ml vials,4158911000001107,AMP,1404000P0BCAAAE
+37055911000001102,Tetanus vaccine (adsorbed) suspension for injection 0.5ml pre-filled syringes,37055911000001102,VMP,1404000R0AAAGAG
+3002411000001104,Clostet vaccine suspension for injection 0.5ml pre-filled syringes,3002411000001104,AMP,1404000R0BFAAAG
+36146311000001103,"Typhoid vaccine (live, oral, strain ty21a) gastro-resistant capsules",36146311000001103,VMP,1404000S0AAACAC
+39715111000001101,Typhoid polysaccharide 25micrograms/0.5ml vaccine solution for injection pre-filled syringes,39715111000001101,VMP,1404000S0AAADAD
+2998811000001100,Vivotif vaccine gastro-resistant capsules,2998811000001100,AMP,1404000S0BDAAAC
+2995611000001105,Typhim Vi 25micrograms/0.5ml vaccine solution for injection pre-filled syringes,2995611000001105,AMP,1404000S0BEAAAD
+2996711000001109,Typherix 25micrograms/0.5ml vaccine solution for injection pre-filled syringes,2996711000001109,AMP,1404000S0BFAAAD
+36150811000001108,Yellow fever vaccine (live) powder and solvent for suspension for injection 0.5ml vials,36150811000001108,VMP,1404000U0AAAAAA
+45399211000001102,Yellow fever vaccine (live) powder and solvent for suspension for injection 0.5ml vials,45399211000001102,AMP,1404000U0AAAAAA
+8087111000001106,Arilvax vaccine powder and solvent for suspension for injection 0.5ml vials,8087111000001106,AMP,1404000U0BBAAAA
+4820311000001102,Stamaril vaccine powder and solvent for suspension for injection 0.5ml vials,4820311000001102,AMP,1404000U0BCAAAA
+4639811000001109,"Measles, Mumps and Rubella vaccine (live) powder and solvent for solution for injection 0.5ml vials",4639811000001109,VMP,1404000W0AAABAB
+14015211000001108,"Measles, Mumps and Rubella vaccine (live) powder and solvent for suspension for injection 0.5ml pre-filled syringes",14015211000001108,VMP,1404000W0AAADAD
+34938511000001103,"Measles, Mumps and Rubella vaccine (live) powder and solvent for solution for injection 0.5ml pre-filled syringes",34938511000001103,VMP,1404000W0AAAEAE
+4830211000001107,M-M-R II vaccine powder and solvent for solution for injection 0.5ml vials,4830211000001107,AMP,1404000W0BEAAAB
+4621611000001106,Priorix vaccine powder and solvent for solution for injection 0.5ml vials,4621611000001106,AMP,1404000W0BHAAAB
+34925111000001104,Priorix vaccine powder and solvent for solution for injection 0.5ml pre-filled syringes,34925111000001104,AMP,1404000W0BHABAE
+13968211000001108,M-M-RVAXPRO vaccine powder and solvent for suspension for injection 0.5ml pre-filled syringes,13968211000001108,AMP,1404000W0BIAAAD
+17192211000001101,"Meningococcal oligosaccharide A, C, W135 and Y conjugate vaccine powder and solvent for solution for injection 0.5ml vials",17192211000001101,VMP,1404000X0AAACAC
+3559311000001108,"Meningococcal polysaccharide A, C, W135 and Y conjugate vaccine powder and solvent for solution for injection 0.5ml vials",3559311000001108,VMP,1404000X0AAACAC
+20556211000001108,"Meningococcal polysaccharide A, C, W135 and Y conjugate vaccine powder and solvent for solution for injection 0.5ml pre-filled syringes",20556211000001108,VMP,1404000X0AAAGAG
+40039411000001101,"Meningococcal polysaccharide A, C, W135 and Y conjugate vaccine solution for injection 0.5ml vials",40039411000001101,VMP,1404000X0AAAHAH
+3492011000001101,ACWY Vax vaccine powder and solvent for solution for injection 0.5ml vials,3492011000001101,AMP,1404000X0BEAAAC
+17188711000001105,Menveo vaccine powder and solvent for solution for injection 0.5ml vials,17188711000001105,AMP,1404000X0BIAAAC
+20517811000001104,Nimenrix vaccine powder and solvent for solution for injection 0.5ml pre-filled syringes,20517811000001104,AMP,1404000X0BJAAAG
+39779611000001104,MenQuadfi vaccine solution for injection 0.5ml vials,39779611000001104,AMP,1404000X0BKAAAH
+4652111000001107,Haemophilus type b conjugate vaccine powder and solvent for solution for injection 0.5ml vials,4652111000001107,VMP,1404000Y0AAABAB
+4652011000001106,Haemophilus type b conjugate vaccine solution for injection 0.5ml vials,4652011000001106,VMP,1404000Y0AAACAC
+4643711000001103,HibTITER vaccine solution for injection 0.5ml vials,4643711000001103,AMP,1404000Y0BEAAAC
+4644211000001108,Hiberix vaccine powder and solvent for solution for injection 0.5ml vials,4644211000001108,AMP,1404000Y0BFAAAB
+5005111000001108,Tick-borne encephalitis immunoglobulin human solution for injection 2ml vials,5005111000001108,VMP,140500000BNADA0
+5004111000001109,FSME-Bulin solution for injection 2ml vials,5004111000001109,AMP,140500000BNADA0
+5005211000001102,Tick-borne encephalitis immunoglobulin human solution for injection 5ml vials,5005211000001102,VMP,140500000BNAIA0
+5004811000001102,FSME-Bulin solution for injection 5ml vials,5004811000001102,AMP,140500000BNAIA0
+4792711000001107,Normal immunoglobulin human 500mg/10ml solution for infusion vials,4792711000001107,VMP,1405010A0AAAAAA
+39715611000001109,Normal immunoglobulin human 10g powder and solvent for solution for injection bottles,39715611000001109,VMP,1405010A0AAABAB
+9054711000001105,Normal immunoglobulin human 10g powder and solvent for solution for injection bottles,9054711000001105,AMP,1405010A0AAABAB
+4368411000001100,Normal immunoglobulin human 10g/200ml solution for infusion vials,4368411000001100,VMP,1405010A0AAACAC
+7966211000001101,Normal immunoglobulin human 750mg/4.6875ml solution for injection vials,7966211000001101,VMP,1405010A0AAAEAE
+4210311000001103,Normal immunoglobulin human 1.6g/10ml solution for injection vials,4210311000001103,VMP,1405010A0AAAFAF
+39715811000001108,Normal immunoglobulin human 3g powder and solvent for solution for injection bottles,39715811000001108,VMP,1405010A0AAAHAH
+9053911000001105,Normal immunoglobulin human 3g powder and solvent for solution for injection bottles,9053911000001105,AMP,1405010A0AAAHAH
+36032711000001106,Normal immunoglobulin human 6g powder and solvent for solution for infusion bottles,36032711000001106,VMP,1405010A0AAAIAI
+39715711000001100,Normal immunoglobulin human 2.5g powder and solvent for solution for injection bottles,39715711000001100,VMP,1405010A0AAAJAJ
+4515111000001101,Normal immunoglobulin human 5g powder and solvent for solution for injection bottles,4515111000001101,VMP,1405010A0AAAKAK
+4368511000001101,Normal immunoglobulin human 2.5g/50ml solution for infusion vials,4368511000001101,VMP,1405010A0AAALAL
+4368311000001107,Normal immunoglobulin human 5g/100ml solution for infusion vials,4368311000001107,VMP,1405010A0AAANAN
+4428211000001103,Normal immunoglobulin human 1g powder and solvent for solution for injection bottles,4428211000001103,VMP,1405010A0AAAPAP
+39715911000001103,Normal immunoglobulin human 500mg powder and solvent for solution for injection bottles,39715911000001103,VMP,1405010A0AAARAR
+4428311000001106,Normal immunoglobulin human 12g powder and solvent for solution for infusion bottles,4428311000001106,VMP,1405010A0AAAZAZ
+5457711000001100,Normal immunoglobulin human 800mg/5ml solution for injection vials,5457711000001100,VMP,1405010A0AABEBE
+9056311000001100,Normal immunoglobulin human 250mg/1.67ml solution for injection vials,9056311000001100,VMP,1405010A0AABGBG
+9262611000001107,Normal immunoglobulin human 6g/50ml solution for infusion vials,9262611000001107,VMP,1405010A0AABHBH
+9262511000001108,Normal immunoglobulin human 12g/100ml solution for infusion vials,9262511000001108,VMP,1405010A0AABIBI
+9724611000001102,Normal immunoglobulin human 1.5g/9.375ml solution for injection vials,9724611000001102,VMP,1405010A0AABJBJ
+15097611000001109,Normal immunoglobulin human 5g/50ml solution for infusion bottles,15097611000001109,VMP,1405010A0AABKBK
+15097511000001105,Normal immunoglobulin human 10g/100ml solution for infusion bottles,15097511000001105,VMP,1405010A0AABLBL
+15144911000001109,Normal immunoglobulin human 480mg/3ml solution for injection vials,15144911000001109,VMP,1405010A0AABMBM
+15145011000001109,Normal immunoglobulin human 3.2g/20ml solution for injection vials,15145011000001109,VMP,1405010A0AABNBN
+15145311000001107,Normal immunoglobulin human 5g/50ml solution for infusion vials,15145311000001107,VMP,1405010A0AABPBP
+28980511000001109,Normal immunoglobulin human 5g/50ml solution for infusion vials,28980511000001109,AMP,1405010A0AABPBP
+15145411000001100,Normal immunoglobulin human 10g/100ml solution for infusion vials,15145411000001100,VMP,1405010A0AABQBQ
+28981311000001108,Normal immunoglobulin human 10g/100ml solution for infusion vials,28981311000001108,AMP,1405010A0AABQBQ
+15145611000001102,Normal immunoglobulin human 20g/200ml solution for infusion vials,15145611000001102,VMP,1405010A0AABRBR
+28982311000001104,Normal immunoglobulin human 20g/200ml solution for infusion vials,28982311000001104,AMP,1405010A0AABRBR
+15568111000001100,Normal immunoglobulin human 2.5g/25ml solution for infusion vials,15568111000001100,VMP,1405010A0AABSBS
+28978511000001103,Normal immunoglobulin human 2.5g/25ml solution for infusion vials,28978511000001103,AMP,1405010A0AABSBS
+16090711000001104,Normal immunoglobulin human 20g/400ml solution for infusion vials,16090711000001104,VMP,1405010A0AABTBT
+17180811000001100,Normal immunoglobulin human 1g/10ml solution for infusion vials,17180811000001100,VMP,1405010A0AABUBU
+17986911000001106,Normal immunoglobulin human 1.65g/10ml solution for injection vials,17986911000001106,VMP,1405010A0AABVBV
+17987011000001105,Normal immunoglobulin human 3.3g/20ml solution for injection vials,17987011000001105,VMP,1405010A0AABWBW
+19476011000001108,Normal immunoglobulin human 2g/20ml solution for infusion vials,19476011000001108,VMP,1405010A0AABXBX
+19475911000001100,Normal immunoglobulin human 20g/200ml solution for infusion bottles,19475911000001100,VMP,1405010A0AABYBY
+19475711000001102,Normal immunoglobulin human 10g/200ml solution for infusion bottles,19475711000001102,VMP,1405010A0AABZBZ
+19475811000001105,Normal immunoglobulin human 2.5g/50ml solution for infusion bottles,19475811000001105,VMP,1405010A0AACACA
+19476111000001109,Normal immunoglobulin human 5g/100ml solution for infusion bottles,19476111000001109,VMP,1405010A0AACBCB
+19466511000001109,Normal immunoglobulin human 1g/5ml solution for infusion vials,19466511000001109,VMP,1405010A0AACCCC
+19467111000001102,Normal immunoglobulin human 2g/10ml solution for infusion vials,19467111000001102,VMP,1405010A0AACDCD
+19467511000001106,Normal immunoglobulin human 4g/20ml solution for infusion vials,19467511000001106,VMP,1405010A0AACECE
+21216411000001100,Normal immunoglobulin human 1g/20ml solution for infusion vials,21216411000001100,VMP,1405010A0AACFCF
+28989811000001103,Normal immunoglobulin human 10g/100ml solution for infusion vials and Recombinant human hyaluronidase solution for infusion 5ml vials,28989811000001103,VMP,1405010A0AACGCG
+28989911000001108,Normal immunoglobulin human 2.5g/25ml solution for infusion vials and Recombinant human hyaluronidase solution for infusion 1.25ml vials,28989911000001108,VMP,1405010A0AACHCH
+28990011000001100,Normal immunoglobulin human 20g/200ml solution for infusion vials and Recombinant human hyaluronidase solution for infusion 10ml vials,28990011000001100,VMP,1405010A0AACICI
+28990211000001105,Normal immunoglobulin human 30g/300ml solution for infusion vials and Recombinant human hyaluronidase solution for infusion 15ml vials,28990211000001105,VMP,1405010A0AACJCJ
+28990311000001102,Normal immunoglobulin human 5g/50ml solution for infusion vials and Recombinant human hyaluronidase solution for infusion 2.5ml vials,28990311000001102,VMP,1405010A0AACKCK
+32523511000001106,Normal immunoglobulin human 1g/6ml solution for injection vials,32523511000001106,VMP,1405010A0AACLCL
+32466911000001108,Normal immunoglobulin human 2g/12ml solution for injection vials,32466911000001108,VMP,1405010A0AACMCM
+32467311000001105,Normal immunoglobulin human 4g/24ml solution for injection vials,32467311000001105,VMP,1405010A0AACNCN
+32467711000001109,Normal immunoglobulin human 8g/48ml solution for injection vials,32467711000001109,VMP,1405010A0AACPCP
+28990111000001104,Normal immunoglobulin human 30g/300ml solution for infusion vials,28990111000001104,VMP,1405010A0AACQCQ
+28983211000001101,Normal immunoglobulin human 30g/300ml solution for infusion vials,28983211000001101,AMP,1405010A0AACQCQ
+34697911000001102,Normal immunoglobulin human 8g/40ml solution for infusion vials,34697911000001102,VMP,1405010A0AACRCR
+35356311000001108,Normal immunoglobulin human 1g/5ml solution for injection pre-filled syringes,35356311000001108,VMP,1405010A0AACSCS
+35356411000001101,Normal immunoglobulin human 2g/10ml solution for injection pre-filled syringes,35356411000001101,VMP,1405010A0AACTCT
+35431711000001107,Normal immunoglobulin human 2.5g/25ml solution for infusion bottles,35431711000001107,VMP,1405010A0AACUCU
+36108211000001104,Normal immunoglobulin human 1g/6.25ml solution for injection vials,36108211000001104,VMP,1405010A0AACVCV
+36108311000001107,Normal immunoglobulin human 2g/12.5ml solution for injection vials,36108311000001107,VMP,1405010A0AACWCW
+36108411000001100,Normal immunoglobulin human 4g/25ml solution for injection vials,36108411000001100,VMP,1405010A0AACXCX
+41545511000001105,Normal immunoglobulin human 4g/20ml solution for injection pre-filled syringes,41545511000001105,VMP,1405010A0AACYCY
+4205211000001100,Gammabulin 1.6g/10ml solution for injection vials,4205211000001100,AMP,1405010A0BBACAF
+4164111000001105,Sandoglobulin 3g powder and solvent for solution for injection bottles,4164111000001105,AMP,1405010A0BEAAAH
+4164811000001103,Sandoglobulin 6g powder and solvent for solution for infusion bottles,4164811000001103,AMP,1405010A0BEABAI
+4401911000001108,Sandoglobulin 1g powder and solvent for solution for injection bottles,4401911000001108,AMP,1405010A0BEACAP
+4402311000001103,Sandoglobulin 12g powder and solvent for solution for infusion bottles,4402311000001103,AMP,1405010A0BEADAZ
+9253211000001108,Sandoglobulin NF 6g/50ml solution for infusion vials,9253211000001108,AMP,1405010A0BEAEBH
+9253711000001101,Sandoglobulin NF 12g/100ml solution for infusion vials,9253711000001101,AMP,1405010A0BEAFBI
+4764011000001101,Gammagard S/D 5g powder and solvent for solution for injection bottles,4764011000001101,AMP,1405010A0BKAAAK
+4764611000001108,Gammagard S/D 2.5g powder and solvent for solution for injection bottles,4764611000001108,AMP,1405010A0BKABAJ
+4765311000001104,Gammagard S/D 10g powder and solvent for solution for injection bottles,4765311000001104,AMP,1405010A0BKACAB
+4764311000001103,Gammagard S/D 500mg powder and solvent for solution for injection bottles,4764311000001103,AMP,1405010A0BKADAR
+4364311000001102,Vigam Liquid 5g/100ml solution for infusion vials,4364311000001102,AMP,1405010A0BLACAN
+4764811000001107,Vigam-S 2.5g powder and solvent for solution for injection bottles,4764811000001107,AMP,1405010A0BLADAJ
+4505911000001100,Vigam-S 5g powder and solvent for solution for injection bottles,4505911000001100,AMP,1405010A0BLAEAK
+4365411000001105,Vigam Liquid 10g/200ml solution for infusion vials,4365411000001105,AMP,1405010A0BLAFAC
+4364911000001101,Vigam Liquid 2.5g/50ml solution for infusion vials,4364911000001101,AMP,1405010A0BLAGAL
+4763511000001106,Flebogamma 2.5g/50ml solution for infusion vials,4763511000001106,AMP,1405010A0BMAAAL
+4763111000001102,Flebogamma 5g/100ml solution for infusion vials,4763111000001102,AMP,1405010A0BMABAN
+4763311000001100,Flebogamma 10g/200ml solution for infusion vials,4763311000001100,AMP,1405010A0BMACAC
+4781911000001102,Flebogamma 500mg/10ml solution for infusion vials,4781911000001102,AMP,1405010A0BMADAA
+10793911000001104,Octagam 10g/200ml solution for infusion vials,10793911000001104,AMP,1405010A0BNAAAC
+10793711000001101,Octagam 5g/100ml solution for infusion vials,10793711000001101,AMP,1405010A0BNABAN
+10793511000001106,Octagam 2.5g/50ml solution for infusion vials,10793511000001106,AMP,1405010A0BNACAL
+15073711000001100,Octagam 10% 5g/50ml solution for infusion bottles,15073711000001100,AMP,1405010A0BNADBK
+15072511000001103,Octagam 10% 10g/100ml solution for infusion bottles,15072511000001103,AMP,1405010A0BNAEBL
+19470311000001108,Octagam 10% 2g/20ml solution for infusion vials,19470311000001108,AMP,1405010A0BNAFBX
+19470611000001103,Octagam 10% 20g/200ml solution for infusion bottles,19470611000001103,AMP,1405010A0BNAGBY
+19470911000001109,Octagam 5% 10g/200ml solution for infusion bottles,19470911000001109,AMP,1405010A0BNAHBZ
+19471211000001106,Octagam 5% 2.5g/50ml solution for infusion bottles,19471211000001106,AMP,1405010A0BNAICA
+19471511000001109,Octagam 5% 5g/100ml solution for infusion bottles,19471511000001109,AMP,1405010A0BNAJCB
+5438011000001102,Subcuvia 800mg/5ml solution for injection vials,5438011000001102,AMP,1405010A0BPAABE
+5437711000001101,Subcuvia 1.6g/10ml solution for injection vials,5437711000001101,AMP,1405010A0BPABAF
+7949411000001100,Subgam 750mg/4.6875ml solution for injection vials,7949411000001100,AMP,1405010A0BQAAAE
+9721711000001108,Subgam 1.5g/9.375ml solution for injection vials,9721711000001108,AMP,1405010A0BQABBJ
+35940311000001101,Subgam 1g/6.25ml solution for injection vials,35940311000001101,AMP,1405010A0BQACCV
+35940611000001106,Subgam 2g/12.5ml solution for injection vials,35940611000001106,AMP,1405010A0BQADCW
+35940911000001100,Subgam 4g/25ml solution for injection vials,35940911000001100,AMP,1405010A0BQAECX
+9052411000001106,Liberim IM 250mg/1.67ml solution for injection vials,9052411000001106,AMP,1405010A0BRAABG
+9362011000001105,Vivaglobin 1.6g/10ml solution for injection vials,9362011000001105,AMP,1405010A0BSAAAF
+15145111000001105,Vivaglobin 480mg/3ml solution for injection vials,15145111000001105,AMP,1405010A0BSABBM
+15145711000001106,Vivaglobin 3.2g/20ml solution for injection vials,15145711000001106,AMP,1405010A0BSACBN
+15146111000001104,Privigen 5g/50ml solution for infusion vials,15146111000001104,AMP,1405010A0BTAABP
+15146411000001109,Privigen 10g/100ml solution for infusion vials,15146411000001109,AMP,1405010A0BTABBQ
+15146811000001106,Privigen 20g/200ml solution for infusion vials,15146811000001106,AMP,1405010A0BTACBR
+15545711000001102,Privigen 2.5g/25ml solution for infusion vials,15545711000001102,AMP,1405010A0BTADBS
+16077211000001101,Flebogamma DIF 500mg/10ml solution for infusion vials,16077211000001101,AMP,1405010A0BUAAAA
+16077411000001102,Flebogamma DIF 2.5g/50ml solution for infusion vials,16077411000001102,AMP,1405010A0BUABAL
+16076811000001102,Flebogamma DIF 5g/100ml solution for infusion vials,16076811000001102,AMP,1405010A0BUACAN
+16077011000001106,Flebogamma DIF 10g/200ml solution for infusion vials,16077011000001106,AMP,1405010A0BUADAC
+16077711000001108,Flebogamma DIF 20g/400ml solution for infusion vials,16077711000001108,AMP,1405010A0BUAEBT
+19177211000001102,Flebogamma DIF 10g/100ml solution for infusion vials,19177211000001102,AMP,1405010A0BUAFBQ
+19177411000001103,Flebogamma DIF 20g/200ml solution for infusion vials,19177411000001103,AMP,1405010A0BUAGBR
+19177611000001100,Flebogamma DIF 5g/50ml solution for infusion vials,19177611000001100,AMP,1405010A0BUAHBP
+17171811000001101,Kiovig 1g/10ml solution for infusion vials,17171811000001101,AMP,1405010A0BVAABU
+17172011000001104,Kiovig 2.5g/25ml solution for infusion vials,17172011000001104,AMP,1405010A0BVABBS
+17172211000001109,Kiovig 5g/50ml solution for infusion vials,17172211000001109,AMP,1405010A0BVACBP
+17172411000001108,Kiovig 10g/100ml solution for infusion vials,17172411000001108,AMP,1405010A0BVADBQ
+17172711000001102,Kiovig 20g/200ml solution for infusion vials,17172711000001102,AMP,1405010A0BVAEBR
+33221311000001102,Kiovig 30g/300ml solution for infusion vials,33221311000001102,AMP,1405010A0BVAFCQ
+17199811000001105,Gammaplex 2.5g/50ml solution for infusion vials,17199811000001105,AMP,1405010A0BWAAAL
+17198811000001103,Gammaplex 5g/100ml solution for infusion vials,17198811000001103,AMP,1405010A0BWABAN
+17200311000001105,Gammaplex 10g/200ml solution for infusion vials,17200311000001105,AMP,1405010A0BWACAC
+21714211000001102,Gammaplex 20g/400ml solution for infusion vials,21714211000001102,AMP,1405010A0BWADBT
+36937511000001108,Gammaplex 10% 5g/50ml solution for infusion bottles,36937511000001108,AMP,1405010A0BWAEBK
+36941011000001106,Gammaplex 10% 10g/100ml solution for infusion bottles,36941011000001106,AMP,1405010A0BWAFBL
+36941211000001101,Gammaplex 10% 20g/200ml solution for infusion bottles,36941211000001101,AMP,1405010A0BWAGBY
+37564711000001109,Gammaplex 10g/100ml solution for infusion vials,37564711000001109,AMP,1405010A0BWAHBQ
+37564911000001106,Gammaplex 20g/200ml solution for infusion vials,37564911000001106,AMP,1405010A0BWAIBR
+37565111000001107,Gammaplex 5g/50ml solution for infusion vials,37565111000001107,AMP,1405010A0BWAJBP
+17976811000001109,Gammanorm 1.65g/10ml solution for injection vials,17976811000001109,AMP,1405010A0BXAABV
+17976511000001106,Gammanorm 3.3g/20ml solution for injection vials,17976511000001106,AMP,1405010A0BXABBW
+32503011000001107,Gammanorm 1g/6ml solution for injection vials,32503011000001107,AMP,1405010A0BXACCL
+32467111000001108,Gammanorm 2g/12ml solution for injection vials,32467111000001108,AMP,1405010A0BXADCM
+32467511000001104,Gammanorm 4g/24ml solution for injection vials,32467511000001104,AMP,1405010A0BXAECN
+32467911000001106,Gammanorm 8g/48ml solution for injection vials,32467911000001106,AMP,1405010A0BXAFCP
+19804711000001100,Gamunex 10% 5g/50ml solution for infusion vials,19804711000001100,AMP,1405010A0BYAABP
+19804911000001103,Gamunex 10% 10g/100ml solution for infusion vials,19804911000001103,AMP,1405010A0BYABBQ
+19805111000001102,Gamunex 10% 20g/200ml solution for infusion vials,19805111000001102,AMP,1405010A0BYACBR
+19839011000001108,Gamunex 10% 1g/10ml solution for infusion vials,19839011000001108,AMP,1405010A0BYADBU
+19466811000001107,Hizentra 1g/5ml solution for infusion vials,19466811000001107,AMP,1405010A0BZAACC
+19467211000001108,Hizentra 2g/10ml solution for infusion vials,19467211000001108,AMP,1405010A0BZABCD
+19467611000001105,Hizentra 4g/20ml solution for infusion vials,19467611000001105,AMP,1405010A0BZACCE
+35323911000001104,Hizentra 1g/5ml solution for injection pre-filled syringes,35323911000001104,AMP,1405010A0BZADCS
+35324211000001106,Hizentra 2g/10ml solution for injection pre-filled syringes,35324211000001106,AMP,1405010A0BZAECT
+40760711000001109,Hizentra 1g/5ml solution for injection pre-filled syringes,40760711000001109,AMP,1405010A0BZAFCS
+41542811000001101,Hizentra 4g/20ml solution for injection pre-filled syringes,41542811000001101,AMP,1405010A0BZAGCY
+21209611000001107,Intratect 1g/20ml solution for infusion vials,21209611000001107,AMP,1405010A0CBAACF
+21209911000001101,Intratect 2.5g/50ml solution for infusion vials,21209911000001101,AMP,1405010A0CBABAL
+21210311000001109,Intratect 5g/100ml solution for infusion vials,21210311000001109,AMP,1405010A0CBACAN
+21210611000001104,Intratect 10g/200ml solution for infusion vials,21210611000001104,AMP,1405010A0CBADAC
+21830411000001101,Intratect 1g/10ml solution for infusion vials,21830411000001101,AMP,1405010A0CBAEBU
+21830811000001104,Intratect 5g/50ml solution for infusion vials,21830811000001104,AMP,1405010A0CBAFBP
+21832011000001109,Intratect 10g/100ml solution for infusion vials,21832011000001109,AMP,1405010A0CBAGBQ
+21833011000001100,Intratect 20g/200ml solution for infusion vials,21833011000001100,AMP,1405010A0CBAHBR
+22355711000001102,Aragam 2.5g/50ml solution for infusion vials,22355711000001102,AMP,1405010A0CCAAAL
+22355911000001100,Aragam 5g/100ml solution for infusion vials,22355911000001100,AMP,1405010A0CCABAN
+22356211000001103,Aragam 10g/200ml solution for infusion vials,22356211000001103,AMP,1405010A0CCACAC
+22356511000001100,Aragam 20g/400ml solution for infusion vials,22356511000001100,AMP,1405010A0CCADBT
+28982111000001101,HyQvia 10g/100ml solution for infusion and 5ml vials,28982111000001101,AMP,1405010A0CDAACG
+28980311000001103,HyQvia 2.5g/25ml solution for infusion and 1.25ml vials,28980311000001103,AMP,1405010A0CDABCH
+28982911000001103,HyQvia 20g/200ml solution for infusion and 10ml vials,28982911000001103,AMP,1405010A0CDACCI
+28983911000001105,HyQvia 30g/300ml solution for infusion and 15ml vials,28983911000001105,AMP,1405010A0CDADCJ
+28981111000001106,HyQvia 5g/50ml solution for infusion and 2.5ml vials,28981111000001106,AMP,1405010A0CDAECK
+34485211000001102,Iqymune 2g/20ml solution for infusion vials,34485211000001102,AMP,1405010A0CEAABX
+34485011000001107,Iqymune 5g/50ml solution for infusion vials,34485011000001107,AMP,1405010A0CEABBP
+34485711000001109,Iqymune 10g/100ml solution for infusion vials,34485711000001109,AMP,1405010A0CEACBQ
+34485911000001106,Iqymune 20g/200ml solution for infusion vials,34485911000001106,AMP,1405010A0CEADBR
+34690411000001106,Cuvitru 1g/5ml solution for infusion vials,34690411000001106,AMP,1405010A0CFAACC
+34690611000001109,Cuvitru 2g/10ml solution for infusion vials,34690611000001109,AMP,1405010A0CFABCD
+34690211000001107,Cuvitru 4g/20ml solution for infusion vials,34690211000001107,AMP,1405010A0CFACCE
+34690911000001103,Cuvitru 8g/40ml solution for infusion vials,34690911000001103,AMP,1405010A0CFADCR
+35379311000001103,Panzyga 2.5g/25ml solution for infusion bottles,35379311000001103,AMP,1405010A0CGAACU
+35379511000001109,Panzyga 5g/50ml solution for infusion bottles,35379511000001109,AMP,1405010A0CGABBK
+35379911000001102,Panzyga 10g/100ml solution for infusion bottles,35379911000001102,AMP,1405010A0CGACBL
+35380411000001105,Panzyga 20g/200ml solution for infusion bottles,35380411000001105,AMP,1405010A0CGADBY
+39931311000001101,Cutaquig 1g/6ml solution for injection vials,39931311000001101,AMP,1405010A0CHAACL
+39931511000001107,Cutaquig 2g/12ml solution for injection vials,39931511000001107,AMP,1405010A0CHABCM
+39931711000001102,Cutaquig 4g/24ml solution for injection vials,39931711000001102,AMP,1405010A0CHACCN
+39931911000001100,Cutaquig 8g/48ml solution for injection vials,39931911000001100,AMP,1405010A0CHADCP
+42722511000001104,Yimmugo 10g/100ml solution for infusion vials,42722511000001104,AMP,1405010A0CIAABQ
+42722711000001109,Yimmugo 20g/200ml solution for infusion vials,42722711000001109,AMP,1405010A0CIABBR
+42722311000001105,Yimmugo 5g/50ml solution for infusion vials,42722311000001105,AMP,1405010A0CIACBP
+43995311000001108,Gamten 10g/100ml solution for infusion bottles,43995311000001108,AMP,1405010A0CJAABL
+43995511000001102,Gamten 20g/200ml solution for infusion bottles,43995511000001102,AMP,1405010A0CJABBY
+43995711000001107,Gamten 5g/50ml solution for infusion bottles,43995711000001107,AMP,1405010A0CJACBK
+72171000001103,Tetanus immunoglobulin human 250unit solution for injection vials,72171000001103,VMP,1405020A0AAABAB
+4953011000001103,Tetanus immunoglobulin human 250unit solution for injection vials,4953011000001103,AMP,1405020A0AAABAB
+9478811000001102,Tetanus immunoglobulin human 250units/1ml solution for injection pre-filled syringes,9478811000001102,VMP,1405020A0AAACAC
+4122211000001101,Tetabulin 250units/1ml solution for injection pre-filled syringes,4122211000001101,AMP,1405020A0BCAAAC
+4955911000001103,Liberim T 250unit solution for injection vials,4955911000001103,AMP,1405020A0BDAAAB
+39715511000001105,Hepatitis B immunoglobulin human 500units/5ml solution for injection vials,39715511000001105,VMP,1405020B0AAAAAA
+5250811000001105,Hepatitis B immunoglobulin human 500units/5ml solution for injection vials,5250811000001105,AMP,1405020B0AAAAAA
+39715411000001106,Hepatitis B immunoglobulin human 200units/2ml solution for injection vials,39715411000001106,VMP,1405020B0AAABAB
+5250511000001107,Hepatitis B immunoglobulin human 200units/2ml solution for injection vials,5250511000001107,AMP,1405020B0AAABAB
+9051511000001102,Liberim HB 500units/5ml solution for injection vials,9051511000001102,AMP,1405020B0BBAAAA
+41883111000001109,Varicella immunoglobulin 250mg solution for injection vials,41883111000001109,VMP,1405020C0AAAAAA
+4984311000001107,Varicella-Zoster immunoglobulin human 250mg solution for injection vials,4984311000001107,AMP,1405020C0AAAAAA
+9050711000001104,Liberim Z 250mg solution for injection vials,9050711000001104,AMP,1405020C0BBAAAA
+5002011000001102,Rabies immunoglobulin human 500unit solution for injection vials,5002011000001102,VMP,1405020D0AAABAB
+4996611000001105,Rabies immunoglobulin human 500unit solution for injection vials,4996611000001105,AMP,1405020D0AAABAB
+39694311000001106,"Anti-D (RHO) immunoglobulin 1,250units/1ml solution for injection pre-filled syringes",39694311000001106,VMP,1405030A0AAABAB
+4971911000001102,"Anti-D (RHO) immunoglobulin 1,250units/1ml solution for injection pre-filled syringes",4971911000001102,AMP,1405030A0AAABAB
+13340711000001104,"Anti-D (RHO) immunoglobulin 1,500unit powder and solvent for solution for injection vials",13340711000001104,VMP,1405030A0AAAIAI
+8174811000001108,"Anti-D (RHO) immunoglobulin 1,500units/2ml solution for injection pre-filled syringes",8174811000001108,VMP,1405030A0AAAJAJ
+39694511000001100,Anti-D (RHO) immunoglobulin 250unit solution for injection vials,39694511000001100,VMP,1405030A0AAAMAM
+39694711000001105,Anti-D (RHO) immunoglobulin 500unit solution for injection vials,39694711000001105,VMP,1405030A0AAANAN
+39694411000001104,"Anti-D (RHO) immunoglobulin 2,500unit solution for injection vials",39694411000001104,VMP,1405030A0AAAPAP
+7577811000001104,"Anti-D (RHO) immunoglobulin 5,000unit powder and solvent for solution for injection vials",7577811000001104,VMP,1405030A0AAAQAQ
+9566111000001107,"Anti-D (RHO) immunoglobulin 1,500unit solution for injection vials",9566111000001107,VMP,1405030A0AAARAR
+7559711000001102,"Partobulin SDF 1,250units/1ml solution for injection pre-filled syringes",7559711000001102,AMP,1405030A0BBADAB
+7577611000001103,"WinRho SDF 1,500unit powder and solvent for solution for injection vials",7577611000001103,AMP,1405030A0BCABAI
+7578011000001106,"WinRho SDF 5,000unit powder and solvent for solution for injection vials",7578011000001106,AMP,1405030A0BCACAQ
+8173611000001106,"Rhophylac 1,500units/2ml solution for injection pre-filled syringes",8173611000001106,AMP,1405030A0BDAAAJ
+9048411000001105,Liberim D 500 solution for injection vials,9048411000001105,AMP,1405030A0BEAAAN
+9048211000001106,Liberim D 250 solution for injection vials,9048211000001106,AMP,1405030A0BEABAM
+4992311000001104,D-Gam Anti-D immunoglobulin 250unit solution for injection vials,4992311000001104,AMP,1405030A0BFAAAM
+4992611000001109,D-Gam Anti-D immunoglobulin 500unit solution for injection vials,4992611000001109,AMP,1405030A0BFABAN
+4993611000001104,"D-Gam Anti-D immunoglobulin 2,500unit solution for injection vials",4993611000001104,AMP,1405030A0BFACAP
+4993011000001106,"D-Gam Anti-D immunoglobulin 1,500unit solution for injection vials",4993011000001106,AMP,1405030A0BFADAR
+333552007,VMP previous to 35369211000001101,333552007,VMP,1404000F0AAARAR
+333566002,VMP previous to 36055711000001103,333566002,VMP,1404000G0AAACAC
+333607004,VMP previous to 39709311000001104,333607004,VMP,1404000N0AAAAAA
+333641007,VMP previous to 37055911000001102,333641007,VMP,1404000R0AAAGAG
+333668007,VMP previous to 39718511000001102,333668007,VMP,1404000APAAACAC
+333670003,VMP previous to 39718611000001103,333670003,VMP,1404000APAAAAAA
+333700009,VMP previous to 10246811000001101,333700009,VMP,1404000AAAAABAB
+333703006,VMP previous to 36055511000001108,333703006,VMP,140400070AAAAAA
+333705004,VMP previous to 36055411000001109,333705004,VMP,140400070AAABAB
+333727008,VMP previous to 39715611000001109,333727008,VMP,1405010A0AAABAB
+333729006,VMP previous to 36032711000001106,333729006,VMP,1405010A0AAAIAI
+333731002,VMP previous to 39715811000001108,333731002,VMP,1405010A0AAAHAH
+333732009,VMP previous to 39715711000001100,333732009,VMP,1405010A0AAAJAJ
+333734005,VMP previous to 39715911000001103,333734005,VMP,1405010A0AAARAR
+333769007,VMP previous to 72171000001103,333769007,VMP,1405020A0AAABAB
+333773005,VMP previous to 39715411000001106,333773005,VMP,1405020B0AAABAB
+333774004,VMP previous to 39715511000001105,333774004,VMP,1405020B0AAAAAA
+333775003,VMP previous to 41883111000001109,333775003,VMP,1405020C0AAAAAA
+333783009,VMP previous to 39694311000001106,333783009,VMP,1405030A0AAABAB
+333784003,VMP previous to 39694511000001100,333784003,VMP,1405030A0AAAMAM
+333785002,VMP previous to 39694711000001105,333785002,VMP,1405030A0AAANAN
+333787005,VMP previous to 39694411000001104,333787005,VMP,1405030A0AAAPAP
+333790004,"VMP previous to 13340711000001104, 9566111000001107",333790004,VMP,1405030A0AAAIAI
+347245008,VMP previous to 36146311000001103,347245008,VMP,1404000S0AAACAC
+347689002,VMP previous to 35369411000001102,347689002,VMP,1404000G0AAABAB
+347690006,VMP previous to 35369311000001109,347690006,VMP,1404000G0AAAAAA
+348045000,VMP previous to 39714111000001100,348045000,VMP,140400030AAACAC
+348046004,VMP previous to 39716811000001100,348046004,VMP,1404000H0AAAKAK
+348047008,VMP previous to 39716611000001104,348047008,VMP,1404000H0AAAFAF
+348070000,VMP previous to 39715111000001101,348070000,VMP,1404000S0AAADAD
+351451004,VMP previous to 36055611000001107,351451004,VMP,140400030AAADAD
+406325005,VMP previous to 39714111000001100,406325005,VMP,140400030AAACAC
+407806006,VMP previous to 36150811000001108,407806006,VMP,1404000U0AAAAAA
+4177411000001100,VMP previous to 9478811000001102,4177411000001100,VMP,1405020A0AAACAC
