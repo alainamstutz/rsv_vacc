@@ -179,7 +179,7 @@ data_vax <-
     catchup_cohort = birth_date >= cohort_dates$catchup_dob_from &
       birth_date <= cohort_dates$catchup_dob_to,
     elig_age = case_when(
-      phase == "Launch" ~ age_rule_met(age, age_late, 75, 79) | catchup_cohort,
+      phase == "NHS Launch" ~ age_rule_met(age, age_late, 75, 79) | catchup_cohort,
       phase == "Year two" ~ age_rule_met(age, age_late, 75, 79),
       phase %in% c("Year two, 80+ and care homes", "Year three, at-risk 65-74") ~
         age_rule_met(age, age_late, 75),
@@ -249,14 +249,14 @@ flag_long <-
 
 # ---- Table 0: number of flags per record ----
 make_flag_count_table(flag_long, denom_records_initial) |>
-  write_table_pair(output_dirs$consistency, "count_record_flag_count",
+  write_table_pair(output_dirs$consistency, "00_count_record_flag_count",
                    c("n_records", "denom_records_total"))
 
 # ---- Table 1: each flag across all records ----
 flag_long |>
   make_summary_table_total("flag_type", denom_records_initial, denom_patients_initial) |>
   arrange(flag_type) |>
-  write_table_pair(output_dirs$consistency, "count_overall_noninterval_flags",
+  write_table_pair(output_dirs$consistency, "01_count_overall_noninterval_flags",
                    c("n_records", "n_patients", "denom_records_total", "denom_patients_total"))
 
 # ---- Table 2: phase x product x flag, with records and patients active on the vaccination date ----
@@ -286,7 +286,7 @@ flag_long |>
   left_join(denom_phase_product, by = c("phase", "vax_product")) |>
   mutate(phase = factor(phase, levels = levels(phase_info$phase_label))) |>
   arrange(phase, vax_product, flag_type) |>
-  write_table_pair(output_dirs$consistency, "count_phase_product_noninterval_flags",
+  write_table_pair(output_dirs$consistency, "02_count_phase_product_noninterval_flags",
                    c("n_records", "n_patients", "n_records_active", "n_patients_active",
                      "denom_records", "denom_patients", "denom_records_active", "denom_patients_active"))
 
@@ -298,10 +298,10 @@ data_vax |>
   mutate(denom_records_phase = sum(n_records)) |>
   ungroup() |>
   arrange(phase, eligibility_pattern, ageband, sex) |>
-  write_table_pair(output_dirs$eligibility, "count_phase_eligibility",
+  write_table_pair(output_dirs$eligibility, "03_count_phase_eligibility",
                    c("n_records", "n_patients", "denom_records_phase"))
 
-# ---- At-risk components: records from 2026-09-01 possibly aged 65-74 ----
+# ---- Table 3b: at-risk components, records from 2026-09-01 possibly aged 65-74 ----
 data_vax |>
   filter(phase == "Year three, at-risk 65-74", age_rule_met(age, age_late, 65, 74)) |>
   mutate(atrisk_pattern = coalesce(atrisk_pattern, "none")) |>
@@ -309,16 +309,16 @@ data_vax |>
   summarise(n_records = n_distinct(event_id), n_patients = n_distinct(patient_id), .groups = "drop") |>
   mutate(denom_patients = sum(n_patients)) |>
   arrange(desc(n_patients)) |>
-  write_table_pair(output_dirs$eligibility, "count_atrisk_components",
+  write_table_pair(output_dirs$eligibility, "03b_count_atrisk_components",
                    c("n_records", "n_patients", "denom_patients"))
 
-# ---- Same-day mixed-product patterns by phase ----
+# ---- Table 2b: same-day mixed-product patterns by phase ----
 data_vax |>
   filter(flag_same_day_mixed_product) |>
   distinct(patient_id, vax_date, phase, product_pattern) |>
   count(phase, product_pattern, name = "n_patient_days") |>
   arrange(phase, desc(n_patient_days)) |>
-  write_table_pair(output_dirs$consistency, "count_same_day_mixed_product_patterns",
+  write_table_pair(output_dirs$consistency, "02b_count_same_day_mixed_product_patterns",
                    "n_patient_days")
 
 
@@ -362,7 +362,7 @@ data_vax_interval <-
 data_vax_interval |>
   make_interval_table("group") |>
   arrange(group, interval_bin) |>
-  write_table_pair(output_dirs$repeat_dose, "count_repeat_doses",
+  write_table_pair(output_dirs$repeat_dose, "04_count_repeat_doses",
                    c("n_intervals", "n_patients", "denom_intervals_group", "denom_patients_group",
                      "denom_intervals_total", "denom_patients_total"))
 
@@ -370,11 +370,11 @@ data_vax_interval |>
 data_vax_interval |>
   make_interval_table(c("group", "prev_product", "vax_product")) |>
   arrange(group, prev_product, vax_product, interval_bin) |>
-  write_table_pair(output_dirs$repeat_dose, "count_repeat_product_transition",
+  write_table_pair(output_dirs$repeat_dose, "05_count_repeat_product_transition",
                    c("n_intervals", "n_patients", "denom_intervals_group", "denom_patients_group",
                      "denom_intervals_total", "denom_patients_total"))
 
-# ---- Repeat-dose flags by phase of the later dose ----
+# ---- Table 5b: repeat-dose flags by phase of the later dose ----
 data_vax_interval |>
   group_by(phase) |>
   summarise(
@@ -384,7 +384,7 @@ data_vax_interval |>
     n_patients = n_distinct(patient_id),
     .groups = "drop"
   ) |>
-  write_table_pair(output_dirs$repeat_dose, "count_repeat_flags_phase",
+  write_table_pair(output_dirs$repeat_dose, "05b_count_repeat_flags_phase",
                    c("n_flag_repeat_dose", "n_flag_repeat_same_pregnancy", "n_intervals", "n_patients"))
 
 
@@ -448,12 +448,12 @@ bind_rows(
   mutate(denom_persons = sum(n_persons)) |>
   ungroup() |>
   arrange(phase, group, ageband, source_combination) |>
-  write_table_pair(output_dirs$sources, "table_rsv_sources", c("n_persons", "denom_persons"))
+  write_table_pair(output_dirs$sources, "06_table_rsv_sources", c("n_persons", "denom_persons"))
 
-# UpSet counts
+# ---- Table 6b: UpSet counts ----
 person_phase |>
   count(phase, group, table, snomed, drug, name = "n_persons") |>
-  write_table_pair(output_dirs$sources, "upset_counts_phase", "n_persons")
+  write_table_pair(output_dirs$sources, "06b_upset_counts_phase", "n_persons")
 
 # ---- Table 7: date agreement between the vaccinations table and each other source ----
 date_agreement <-
@@ -474,7 +474,7 @@ date_agreement |>
   mutate(denom_persons = sum(n_persons)) |>
   ungroup() |>
   arrange(phase, group, comparison, diff_bin) |>
-  write_table_pair(output_dirs$sources, "table_date_agreement", c("n_persons", "denom_persons"))
+  write_table_pair(output_dirs$sources, "07_table_date_agreement", c("n_persons", "denom_persons"))
 
 # ---- Table 8: weekly counts by source ----
 source_long |>
@@ -482,7 +482,7 @@ source_long |>
   mutate(week_start = floor_date(vax_date, "week", week_start = 1)) |>
   count(week_start, source, group, name = "n_records") |>
   arrange(week_start, source, group) |>
-  write_table_pair(output_dirs$sources, "table_vax_by_week_source", "n_records")
+  write_table_pair(output_dirs$sources, "08_table_vax_by_week_source", "n_records")
 
 # ---- Table 8b: monthly source combinations, female 14-50 vs other ----
 # Unit: person per phase, dated by its earliest record in any source.
@@ -502,7 +502,7 @@ person_phase |>
   mutate(denom_persons = sum(n_persons)) |>
   ungroup() |>
   arrange(month, group, source_combination) |>
-  write_table_pair(output_dirs$sources, "table_sources_by_month", c("n_persons", "denom_persons"))
+  write_table_pair(output_dirs$sources, "08b_table_sources_by_month", c("n_persons", "denom_persons"))
 
 # ---- Table 12: pregnancy code (PREG_COD) around doses in women aged 14-50 ----
 # pregnancy_context: a PREG_COD code within pregnancy_window_days before (incl. the dose date) and/or after the dose
@@ -523,7 +523,7 @@ maternal_age_records |>
   mutate(denom_records = sum(n_records)) |>
   ungroup() |>
   arrange(phase, vax_product, pregnancy_context) |>
-  write_table_pair(output_dirs$eligibility, "count_maternal_age_pregnancy_code",
+  write_table_pair(output_dirs$eligibility, "12a_count_maternal_age_pregnancy_code",
                    c("n_records", "n_patients", "denom_records"))
 
 # (b) person-phases with any record in any source, by source combination
@@ -542,7 +542,7 @@ person_phase |>
   mutate(denom_persons = sum(n_persons)) |>
   ungroup() |>
   arrange(phase, source_combination, pregnancy_context) |>
-  write_table_pair(output_dirs$sources, "table_sources_pregnancy_code", c("n_persons", "denom_persons"))
+  write_table_pair(output_dirs$sources, "12b_table_sources_pregnancy_code", c("n_persons", "denom_persons"))
 
 # ---- Table 13: interim crude mother-infant linkage check (parents table) ----
 # Unit: female 14-50 person-phase, dated by its earliest record in any source, from the first licence (infants are extracted from 2023-07-01).
@@ -594,7 +594,7 @@ infant_link |>
   mutate(denom_persons = sum(n_persons)) |>
   ungroup() |>
   arrange(phase, full_followup, pregnancy_context, infant_birth) |>
-  write_table_pair(output_dirs$linkage, "count_maternal_infant_link", c("n_persons", "denom_persons"))
+  write_table_pair(output_dirs$linkage, "13a_count_maternal_infant_link", c("n_persons", "denom_persons"))
 
 # (b) linked infant (born in the dose month to infant_months_after later) by source combination
 infant_link |>
@@ -603,7 +603,7 @@ infant_link |>
   mutate(denom_persons = sum(n_persons)) |>
   ungroup() |>
   arrange(phase, full_followup, source_combination, linked) |>
-  write_table_pair(output_dirs$linkage, "count_maternal_infant_link_sources", c("n_persons", "denom_persons"))
+  write_table_pair(output_dirs$linkage, "13b_count_maternal_infant_link_sources", c("n_persons", "denom_persons"))
 
 # ---- Table 9: SNOMED CT code mix by source combination ----
 rsv_vax_snomed |>
@@ -616,7 +616,7 @@ rsv_vax_snomed |>
   mutate(denom_records = sum(n_records)) |>
   ungroup() |>
   arrange(phase, group, source_combination, vax_snomed) |>
-  write_table_pair(output_dirs$sources, "table_snomed_code_mix", c("n_records", "denom_records"))
+  write_table_pair(output_dirs$sources, "09_table_snomed_code_mix", c("n_records", "denom_records"))
 
 # ---- Table 10: declined or contraindicated codes on or after a vaccination date ----
 contraindicated_codes <-
@@ -648,7 +648,7 @@ conflicts |>
     by = c("phase", "group")
   ) |>
   arrange(phase, group, code_type, timing) |>
-  write_table_pair(output_dirs$sources, "table_decline_contra_conflicts",
+  write_table_pair(output_dirs$sources, "10_table_decline_contra_conflicts",
                    c("n_patients", "denom_patients_vaccinated"))
 
 # ---- Table 11: first RSV record in any source by phase, region and IMD quintile ----
@@ -663,6 +663,6 @@ first_vax_phase |>
   )}() |>
   relocate(stratum_type, .before = stratum) |>
   arrange(stratum_type, phase, group, ageband, stratum) |>
-  write_table_pair(output_dirs$sources, "count_first_dose_imd_region", "n_patients")
+  write_table_pair(output_dirs$sources, "11_count_first_dose_imd_region", "n_patients")
 
 message("RSV data quality tables written to ", output_dir)

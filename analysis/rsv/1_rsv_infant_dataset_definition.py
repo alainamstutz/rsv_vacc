@@ -1,5 +1,5 @@
 ###
-# Purpose: Extract infants with a recorded mother (parents table), for the interim crude mother-infant linkage check (rsv_report.md, section 5.5).
+# Purpose: Extract infants with a recorded mother (parents table), for the interim crude mother-infant linkage check (rsv_report.md, section 4.5).
 # Population: born from 2023-07-01 (month of the first RSV vaccine licence) and a valid mother_id.
 # The R script joins mother_id to the patient_id of vaccinated women aged 14-50.
 # Note: date of birth is the 1st of the month (OpenSAFELY default), so dose-to-birth intervals are in whole months.
