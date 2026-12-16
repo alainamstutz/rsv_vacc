@@ -1,8 +1,27 @@
 version: '5.0'
 
 actions:
-  generate_dataset:
-    run: ehrql:v1 generate-dataset analysis/dataset_definition.py --output output/dataset.csv.gz
+#######################################################
+# RSV vaccination data quality
+#######################################################
+
+  extract_rsv:
+    run: ehrql:v1 generate-dataset analysis/rsv/1_rsv_dataset_definition.py
+      --output output/rsv/extract_rsv:arrow
     outputs:
       highly_sensitive:
-        dataset: output/dataset.csv.gz
+        cohort: output/rsv/extract_rsv/*.arrow
+
+  extract_infants:
+    run: ehrql:v1 generate-dataset analysis/rsv/1_rsv_infant_dataset_definition.py
+      --output output/rsv/extract_infants/dataset.arrow
+    outputs:
+      highly_sensitive:
+        cohort: output/rsv/extract_infants/dataset.arrow
+
+  report_data_quality_rsv:
+    run: r:v2 analysis/rsv/2_rsv_data_quality.R
+    needs: [extract_rsv, extract_infants]
+    outputs:
+      moderately_sensitive:
+        csv: output/rsv/rsv_data_quality/*/*.csv

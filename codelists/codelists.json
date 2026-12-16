@@ -1,3 +1,106 @@
 {
-  "files": {}
+  "files": {
+    "nhsd-primary-care-domain-refsets-rsvadmin_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/rsvadmin_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/rsvadmin_cod/20260630/",
+      "downloaded_at": "2026-12-07 11:27:15.864388+00:00Z",
+      "sha": "0fc1fecba2b977b7c0a64a0bde18e61cca5925fc"
+    },
+    "nhsd-primary-care-domain-refsets-rsvdec_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/rsvdec_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/rsvdec_cod/20260630/",
+      "downloaded_at": "2026-12-07 11:27:15.997250+00:00Z",
+      "sha": "9e100cbf261cb8e38659bf86fcf5574239527137"
+    },
+    "nhsd-primary-care-domain-refsets-rsvcon_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/rsvcon_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/rsvcon_cod/20260630/",
+      "downloaded_at": "2026-12-07 11:27:16.150851+00:00Z",
+      "sha": "01973cf0ccb07253ebf2eade002a829834bdb159"
+    },
+    "opensafely-bnf-chapter-14-immunological-products-and-vaccines-dmd.csv": {
+      "id": "opensafely/bnf-chapter-14-immunological-products-and-vaccines-dmd/32a6ff78",
+      "url": "https://www.opencodelists.org/codelist/opensafely/bnf-chapter-14-immunological-products-and-vaccines-dmd/32a6ff78/",
+      "downloaded_at": "2026-12-07 11:27:16.227544+00:00Z",
+      "sha": "0dd9ca900122e51358fbe4f29e50c539d8d0ff25"
+    },
+    "nhsd-primary-care-domain-refsets-preg_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/preg_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/preg_cod/20260630/",
+      "downloaded_at": "2026-12-07 13:30:42.802474+00:00Z",
+      "sha": "d54416f66c429b53dfad46a5894b8e54c388d651"
+    },
+    "nhsd-primary-care-domain-refsets-carehome_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/carehome_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/carehome_cod/20260630/",
+      "downloaded_at": "2026-12-07 11:27:16.959649+00:00Z",
+      "sha": "76ec7b04a909c50941c7ea16913560b4696d05a0"
+    },
+    "nhsd-primary-care-domain-refsets-crdatrisk1_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/crdatrisk1_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/crdatrisk1_cod/20260630/",
+      "downloaded_at": "2026-12-07 11:27:16.412816+00:00Z",
+      "sha": "b22c783c17d556e4292dc3744e4b2ff4d63650bb"
+    },
+    "nhsd-primary-care-domain-refsets-ast_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/ast_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/ast_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:44.112244+00:00Z",
+      "sha": "40b9e08f0468a0cb15af222d626da906d029911f"
+    },
+    "nhsd-primary-care-domain-refsets-astres_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/astres_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/astres_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:44.260915+00:00Z",
+      "sha": "98e2d004cc77c059f3383e22b6d909c561439040"
+    },
+    "nhsd-primary-care-domain-refsets-astadmsn_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/astadmsn_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/astadmsn_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:44.428441+00:00Z",
+      "sha": "1b3aba9c130dafdc6a1aea3254ac6db6dfd6169b"
+    },
+    "nhs-drug-refsets-asttrtatrisk1_cod.csv": {
+      "id": "nhs-drug-refsets/asttrtatrisk1_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhs-drug-refsets/asttrtatrisk1_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:44.620013+00:00Z",
+      "sha": "fff4e0a7581c6396185317beda12886c5fc505c9"
+    },
+    "nhsd-primary-care-domain-refsets-imatrisk1_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/imatrisk1_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/imatrisk1_cod/20260630/",
+      "downloaded_at": "2026-12-07 11:27:16.800718+00:00Z",
+      "sha": "f49c94f63741ea8ecea90e8d94fa3c27b617ad47"
+    },
+    "nhsd-primary-care-domain-refsets-imresatrisk1_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/imresatrisk1_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/imresatrisk1_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:44.743832+00:00Z",
+      "sha": "3c628ed7faa187fbfdad02450596f72d94139bb8"
+    },
+    "nhsd-primary-care-domain-refsets-imtrtatrisk1_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/imtrtatrisk1_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/imtrtatrisk1_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:44.795713+00:00Z",
+      "sha": "9463813708adb160052abc12bf6df3b21bf3a2d7"
+    },
+    "nhsd-primary-care-domain-refsets-imtemp_cod.csv": {
+      "id": "nhsd-primary-care-domain-refsets/imtemp_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhsd-primary-care-domain-refsets/imtemp_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:44.846066+00:00Z",
+      "sha": "371fce6177d56b5655e9d633c40a721ce4b503ed"
+    },
+    "nhs-drug-refsets-eppmiscimmdrug_cod.csv": {
+      "id": "nhs-drug-refsets/eppmiscimmdrug_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhs-drug-refsets/eppmiscimmdrug_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:45.078347+00:00Z",
+      "sha": "bca20c3236f2d49ee1e32d6917996f1c26ac2f31"
+    },
+    "nhs-drug-refsets-immorgtranspdrug_cod.csv": {
+      "id": "nhs-drug-refsets/immorgtranspdrug_cod/20260630",
+      "url": "https://www.opencodelists.org/codelist/nhs-drug-refsets/immorgtranspdrug_cod/20260630/",
+      "downloaded_at": "2026-12-07 12:05:45.262249+00:00Z",
+      "sha": "17a092be0564a8bf87df4cf4fe6e4f71a610fcb3"
+    }
+  }
 }
